@@ -51130,6 +51130,24 @@
 "owner": null,
 "v": 4
 },
+"00374011": {
+"company": {
+"bizr_no": "1318149761",
+"ceo": "허인",
+"founded": "1999-06-25",
+"homepage": "https://www.itf.co.kr",
+"industry_code": "2629",
+"jurir_no": "1201110196065",
+"market": "기타",
+"name": "(주)아이티에프",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-11-29",
+"finance": null,
+"v": 4
+},
 "00374738": {
 "company": {
 "bizr_no": "2148121976",
@@ -54243,6 +54261,44 @@
 "rule": 2,
 "source": "사업보고서 최대주주"
 },
+"v": 4
+},
+"00413213": {
+"company": {
+"bizr_no": "6038129936",
+"ceo": "정기용",
+"founded": "1990-09-27",
+"homepage": "https://www.korinox21.com",
+"industry_code": "24122",
+"jurir_no": "1846110003793",
+"market": "기타",
+"name": "(주) 코리녹스",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-11-29",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260401000683",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 3871372769,
+"operating": 2854175743,
+"revenue": 59726271822,
+"year": 2024
+},
+{
+"net": 1874089640,
+"operating": 1849734249,
+"revenue": 55111127659,
+"year": 2025
+}
+]
+},
+"owner": null,
 "v": 4
 },
 "00413523": {
@@ -59711,6 +59767,49 @@
 "owner": {
 "foreign": null,
 "name": "LION CORPORATION(지분율 100%)",
+"rule": 2,
+"source": "감사보고서 지배기업"
+},
+"v": 4
+},
+"00518998": {
+"company": {
+"bizr_no": "2118678121",
+"ceo": "고은정",
+"founded": "2001-07-01",
+"homepage": "https://cslguplus.co.kr",
+"industry_code": "75991",
+"jurir_no": "1101112271924",
+"market": "기타",
+"name": "(주)씨에스리더",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-11-29",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260310002580",
+"revenue_name": "영업수익",
+"year": 2025,
+"years": [
+{
+"net": 1105100981,
+"operating": 1417805730,
+"revenue": 48182859266,
+"year": 2024
+},
+{
+"net": 1032889965,
+"operating": 1089212815,
+"revenue": 47385051054,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "㈜LG유플러스 지배기업의 종속기업 ㈜아인텔레서비스",
 "rule": 2,
 "source": "감사보고서 지배기업"
 },
@@ -72454,6 +72553,49 @@
 },
 "v": 3
 },
+"00805256": {
+"company": {
+"bizr_no": "1048144371",
+"ceo": "박천웅",
+"founded": "1998-09-24",
+"homepage": "https://www.staffs.co.kr",
+"industry_code": "7512",
+"jurir_no": "1101111589899",
+"market": "기타",
+"name": "스탭스주식회사",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-11-29",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260313001015",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 256331949,
+"operating": 222193924,
+"revenue": 43940490419,
+"year": 2024
+},
+{
+"net": 549510065,
+"operating": 524898274,
+"revenue": 46183840275,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "개별재무제표의 당기순손익 및 순자산이 연결재무제표의 당기순손익 및 순자산에 대한 지배기업의 지분과 일치하도록 회계처리하고 있습니다",
+"rule": 2,
+"source": "감사보고서 지배기업"
+},
+"v": 4
+},
 "00819073": {
 "company": {
 "bizr_no": "2148813475",
@@ -72752,6 +72894,24 @@
 "rule": 2,
 "source": "사업보고서 최대주주"
 },
+"v": 4
+},
+"00821397": {
+"company": {
+"bizr_no": "2208756943",
+"ceo": "전상구",
+"founded": "2007-11-06",
+"homepage": null,
+"industry_code": "76400",
+"jurir_no": "1101113782657",
+"market": "기타",
+"name": "주식회사 엠에스티지",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-11-29",
+"finance": null,
 "v": 4
 },
 "00824950": {
@@ -81916,6 +82076,44 @@
 "rule": 2,
 "source": "감사보고서 지배기업"
 },
+"v": 4
+},
+"01013038": {
+"company": {
+"bizr_no": "1138143191",
+"ceo": "유창훈",
+"founded": "1997-05-12",
+"homepage": "https://www.dabo-corp.com",
+"industry_code": "46",
+"jurir_no": "1101111412785",
+"market": "기타",
+"name": "다보코퍼레이션(주)",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-11-29",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260327000438",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 11793334020,
+"operating": 7396081253,
+"revenue": 37117451283,
+"year": 2024
+},
+{
+"net": 9057153791,
+"operating": 6820720581,
+"revenue": 43351373742,
+"year": 2025
+}
+]
+},
+"owner": null,
 "v": 4
 },
 "01013074": {
@@ -92875,6 +93073,88 @@
 },
 "v": 4
 },
+"01207901": {
+"company": {
+"bizr_no": "2148664984",
+"ceo": "전경헌",
+"founded": "2000-07-26",
+"homepage": "https://www.synapsoft.co.kr",
+"industry_code": "58222",
+"jurir_no": "1101112035172",
+"market": "코스닥",
+"name": "(주)사이냅소프트",
+"stock_code": "466410"
+},
+"disclosures": [
+{
+"date": "2026-11-09",
+"rcept_no": "20261109900666",
+"title": "기업설명회(IR)개최"
+},
+{
+"date": "2026-03-31",
+"rcept_no": "20260331901909",
+"title": "정기주주총회결과"
+},
+{
+"date": "2026-03-23",
+"rcept_no": "20260323901304",
+"title": "감사보고서제출"
+},
+{
+"date": "2026-03-06",
+"rcept_no": "20260306900748",
+"title": "주주총회소집결의"
+},
+{
+"date": "2025-12-15",
+"rcept_no": "20251215900450",
+"title": "주주명부폐쇄기간또는기준일설정"
+}
+],
+"employees": {
+"count": 87,
+"date": "2025-12-31",
+"rcept_no": "20260323000976",
+"salary": 4957609,
+"tenure": 5.0
+},
+"fetched": "2026-11-29",
+"finance": {
+"basis": "별도",
+"rcept_no": "20260323000976",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 6214843502,
+"operating": 6433406838,
+"revenue": 12723597799,
+"year": 2023
+},
+{
+"net": 5990121681,
+"operating": 5074253584,
+"revenue": 13252818490,
+"year": 2024
+},
+{
+"net": 5703045689,
+"operating": 4673775543,
+"revenue": 13472225245,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "전경헌",
+"rate": 39.36,
+"rule": 2,
+"source": "사업보고서 최대주주"
+},
+"v": 4
+},
 "01208186": {
 "company": {
 "bizr_no": "4108694086",
@@ -101830,6 +102110,24 @@
 },
 "v": 4
 },
+"01373037": {
+"company": {
+"bizr_no": "1208807173",
+"ceo": "강영훈",
+"founded": "2015-01-02",
+"homepage": "https://www.pci.co.kr",
+"industry_code": "71392",
+"jurir_no": "1101115305572",
+"market": "기타",
+"name": "(주)휘닉스커뮤니케이션즈",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-11-29",
+"finance": null,
+"v": 4
+},
 "01373240": {
 "company": {
 "bizr_no": "2148724145",
@@ -110153,6 +110451,103 @@
 "foreign": null,
 "name": "㈜에스피시스템스",
 "rate": 45.61,
+"rule": 2,
+"source": "사업보고서 최대주주"
+},
+"v": 4
+},
+"01497373": {
+"company": {
+"bizr_no": "2568601187",
+"ceo": "김태유",
+"founded": "2018-07-05",
+"homepage": "https://www.imbdx.com",
+"industry_code": "701",
+"jurir_no": "1101116801206",
+"market": "코스닥",
+"name": "주식회사 아이엠비디엑스",
+"stock_code": "461030"
+},
+"disclosures": [
+{
+"date": "2026-03-30",
+"rcept_no": "20260330901465",
+"title": "정기주주총회결과"
+},
+{
+"date": "2026-03-20",
+"rcept_no": "20260320900717",
+"title": "감사보고서제출"
+},
+{
+"date": "2026-03-16",
+"rcept_no": "20260316900746",
+"title": "[기재정정]주식매수선택권행사"
+},
+{
+"date": "2026-03-13",
+"rcept_no": "20260313902179",
+"title": "[기재정정]주식매수선택권행사"
+},
+{
+"date": "2026-03-12",
+"rcept_no": "20260312901850",
+"title": "[기재정정]주주총회소집결의"
+},
+{
+"date": "2026-02-27",
+"rcept_no": "20260227902194",
+"title": "주주총회집중일개최사유신고"
+},
+{
+"date": "2026-02-12",
+"rcept_no": "20260212901504",
+"title": "매출액또는손익구조30%(대규모법인은15%)이상변동"
+},
+{
+"date": "2025-12-16",
+"rcept_no": "20251216900700",
+"title": "주주명부폐쇄기간또는기준일설정"
+}
+],
+"employees": {
+"count": 65,
+"date": "2025-12-31",
+"rcept_no": "20260320000681",
+"salary": 58123077,
+"tenure": 3.1
+},
+"fetched": "2026-11-29",
+"finance": {
+"basis": "별도",
+"rcept_no": "20260320000681",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": -10416435627,
+"operating": -7768838247,
+"revenue": 4026931213,
+"year": 2023
+},
+{
+"net": -9576690038,
+"operating": -10611580142,
+"revenue": 3406964929,
+"year": 2024
+},
+{
+"net": -7933872386,
+"operating": -8664254150,
+"revenue": 5328626310,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "김태유",
+"rate": 13.45,
 "rule": 2,
 "source": "사업보고서 최대주주"
 },
@@ -123601,6 +123996,44 @@
 },
 "v": 4
 },
+"01743953": {
+"company": {
+"bizr_no": "2158177279",
+"ceo": "김영준",
+"founded": "1999-05-10",
+"homepage": "https://www.dxg.kr",
+"industry_code": "27213",
+"jurir_no": "1101111689805",
+"market": "기타",
+"name": "(주)디엑스지",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-11-29",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260409002784",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 259652536,
+"operating": 901812826,
+"revenue": 19055915124,
+"year": 2024
+},
+{
+"net": 420121118,
+"operating": 1091350016,
+"revenue": 23867187324,
+"year": 2025
+}
+]
+},
+"owner": null,
+"v": 4
+},
 "01744536": {
 "company": {
 "bizr_no": "2058115499",
@@ -132831,6 +133264,24 @@
 ],
 "employees": null,
 "fetched": "2026-11-02",
+"finance": null,
+"v": 4
+},
+"01987025": {
+"company": {
+"bizr_no": "6798103947",
+"ceo": "박득영",
+"founded": "2026-01-15",
+"homepage": null,
+"industry_code": "64209",
+"jurir_no": "1101140038540",
+"market": "기타",
+"name": "아토모스 유한회사",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-11-29",
 "finance": null,
 "v": 4
 },
