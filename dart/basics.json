@@ -47991,7 +47991,7 @@
 "salary": 49639034,
 "tenure": 9.7
 },
-"fetched": "2026-10-21",
+"fetched": "2026-12-01",
 "finance": {
 "basis": "연결",
 "rcept_no": "20260330000536",
@@ -48025,7 +48025,7 @@
 "rule": 2,
 "source": "사업보고서 최대주주"
 },
-"v": 3
+"v": 4
 },
 "00356361": {
 "company": {
@@ -57435,6 +57435,49 @@
 "rate": 50.0,
 "rule": 2,
 "source": "사업보고서 최대주주"
+},
+"v": 4
+},
+"00471891": {
+"company": {
+"bizr_no": "1078624985",
+"ceo": "배성완",
+"founded": "2002-10-11",
+"homepage": "https://www.educar.co.kr",
+"industry_code": "65121",
+"jurir_no": "1101112629355",
+"market": "기타",
+"name": "하나손해보험 주식회사",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260325000538",
+"revenue_name": null,
+"year": 2025,
+"years": [
+{
+"net": -27962220343,
+"operating": -28947320445,
+"revenue": null,
+"year": 2024
+},
+{
+"net": -34975986974,
+"operating": -51665670897,
+"revenue": null,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "하나금융지주 (주)하나금융지주 유의적인 영향력을 행사하는 기업 (*)",
+"rule": 2,
+"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -70150,6 +70193,24 @@
 "finance": null,
 "v": 4
 },
+"00677282": {
+"company": {
+"bizr_no": "1248150810",
+"ceo": "이승우",
+"founded": "1997-06-10",
+"homepage": "https://www.kmspharm.com",
+"industry_code": "21212",
+"jurir_no": "1301110043115",
+"market": "기타",
+"name": "케이엠에스제약주식회사",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": null,
+"v": 4
+},
 "00679314": {
 "company": {
 "bizr_no": "6038168642",
@@ -74473,6 +74534,158 @@
 "owner": null,
 "v": 4
 },
+"00867098": {
+"company": {
+"bizr_no": "1298178206",
+"ceo": "안승욱",
+"founded": "2004-10-27",
+"homepage": "https://www.t-robotics.net",
+"industry_code": "29271",
+"jurir_no": "1311110126936",
+"market": "코스닥",
+"name": "(주)티로보틱스",
+"stock_code": "117730"
+},
+"disclosures": [
+{
+"date": "2026-09-23",
+"rcept_no": "20260923900598",
+"title": "신주인수권부사채(해외신주인수권부사채포함)발행후만기전사채취득"
+},
+{
+"date": "2026-06-04",
+"rcept_no": "20260604900202",
+"title": "단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-05-26",
+"rcept_no": "20260526900676",
+"title": "신주인수권행사가액의조정"
+},
+{
+"date": "2026-04-14",
+"rcept_no": "20260414900938",
+"title": "전환청구권행사"
+},
+{
+"date": "2026-04-01",
+"rcept_no": "20260401901338",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-04-01",
+"rcept_no": "20260401901215",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-03-27",
+"rcept_no": "20260327902901",
+"title": "정기주주총회결과"
+},
+{
+"date": "2026-03-18",
+"rcept_no": "20260318902529",
+"title": "감사보고서제출"
+},
+{
+"date": "2026-03-06",
+"rcept_no": "20260306900642",
+"title": "주주총회집중일개최사유신고"
+},
+{
+"date": "2026-03-06",
+"rcept_no": "20260306900598",
+"title": "주주총회소집결의"
+},
+{
+"date": "2026-02-13",
+"rcept_no": "20260213902004",
+"title": "매출액또는손익구조30%(대규모법인은15%)이상변동"
+},
+{
+"date": "2026-02-13",
+"rcept_no": "20260213901999",
+"title": "파생상품거래손실발생"
+},
+{
+"date": "2026-01-29",
+"rcept_no": "20260129900798",
+"title": "금전대여결정"
+},
+{
+"date": "2026-01-13",
+"rcept_no": "20260113900494",
+"title": "전환청구권행사"
+},
+{
+"date": "2025-12-17",
+"rcept_no": "20251217000591",
+"title": "주요사항보고서(제3자의전환사채매수선택권행사)"
+},
+{
+"date": "2025-12-17",
+"rcept_no": "20251217000547",
+"title": "주요사항보고서(전환사채매수선택권행사자지정)"
+},
+{
+"date": "2025-12-16",
+"rcept_no": "20251216900804",
+"title": "주주명부폐쇄기간또는기준일설정"
+},
+{
+"date": "2025-12-11",
+"rcept_no": "20251211000457",
+"title": "주요사항보고서(제3자의전환사채매수선택권행사)"
+},
+{
+"date": "2025-12-11",
+"rcept_no": "20251211000451",
+"title": "주요사항보고서(전환사채매수선택권행사자지정)"
+}
+],
+"employees": {
+"count": 121,
+"date": "2025-12-31",
+"rcept_no": "20260319001292",
+"salary": 46931058,
+"tenure": 4.7
+},
+"fetched": "2026-12-01",
+"finance": {
+"basis": "연결",
+"rcept_no": "20260319001292",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": -49702180376,
+"operating": -8210044979,
+"revenue": 66716568313,
+"year": 2023
+},
+{
+"net": -790168243,
+"operating": -7001978684,
+"revenue": 60705396702,
+"year": 2024
+},
+{
+"net": -43084791733,
+"operating": -11908451001,
+"revenue": 43812661900,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "안승욱",
+"rate": 16.89,
+"rule": 2,
+"source": "사업보고서 최대주주"
+},
+"v": 4
+},
 "00867867": {
 "company": {
 "bizr_no": "1078644093",
@@ -76255,6 +76468,44 @@
 },
 "v": 4
 },
+"00886127": {
+"company": {
+"bizr_no": "6128123203",
+"ceo": "곽태영",
+"founded": "2005-06-13",
+"homepage": null,
+"industry_code": "31114",
+"jurir_no": "1950110005780",
+"market": "기타",
+"name": "(주)태창이엔지",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260410003181",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 1015897143,
+"operating": 2410123785,
+"revenue": 39027067806,
+"year": 2024
+},
+{
+"net": 2771193943,
+"operating": 4063648905,
+"revenue": 40419352768,
+"year": 2025
+}
+]
+},
+"owner": null,
+"v": 4
+},
 "00890281": {
 "company": {
 "bizr_no": "2018177964",
@@ -77743,6 +77994,24 @@
 "rule": 2,
 "source": "감사보고서 지배기업"
 },
+"v": 4
+},
+"00930701": {
+"company": {
+"bizr_no": "1378160992",
+"ceo": "정헌권",
+"founded": "2004-05-13",
+"homepage": null,
+"industry_code": "29293",
+"jurir_no": "1201110346206",
+"market": "기타",
+"name": "주식회사 엠코리아",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": null,
 "v": 4
 },
 "00933504": {
@@ -82322,6 +82591,44 @@
 "net": 242578376,
 "operating": 499367181,
 "revenue": 37475522857,
+"year": 2025
+}
+]
+},
+"owner": null,
+"v": 4
+},
+"01013214": {
+"company": {
+"bizr_no": "1048607667",
+"ceo": "최서환",
+"founded": "2007-04-30",
+"homepage": "https://www.hsbtec.co.kr",
+"industry_code": "2512",
+"jurir_no": "1101113669425",
+"market": "기타",
+"name": "주식회사 한신비텍",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260331004615",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 1401173267,
+"operating": 1102446159,
+"revenue": 53804793781,
+"year": 2024
+},
+{
+"net": 4453087754,
+"operating": 3287891280,
+"revenue": 47033348334,
 "year": 2025
 }
 ]
@@ -87652,6 +87959,133 @@
 "foreign": null,
 "name": "정종민",
 "rate": 29.92,
+"rule": 2,
+"source": "사업보고서 최대주주"
+},
+"v": 4
+},
+"01109539": {
+"company": {
+"bizr_no": "2838600313",
+"ceo": "최명배, 장성진 (각자대표)",
+"founded": "2015-10-22",
+"homepage": "https://yikcorp.com",
+"industry_code": "292",
+"jurir_no": "1101115869346",
+"market": "코스닥",
+"name": "(주)와이씨",
+"stock_code": "232140"
+},
+"disclosures": [
+{
+"date": "2026-11-30",
+"rcept_no": "20261130901068",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-11-27",
+"rcept_no": "20261127900824",
+"title": "타법인주식및출자증권취득결정"
+},
+{
+"date": "2026-09-29",
+"rcept_no": "20260929900723",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-09-08",
+"rcept_no": "20260908900247",
+"title": "기업설명회(IR)개최"
+},
+{
+"date": "2026-08-27",
+"rcept_no": "20260827900217",
+"title": "단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-06-29",
+"rcept_no": "20260629900674",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-04-13",
+"rcept_no": "20260413900196",
+"title": "단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-03-27",
+"rcept_no": "20260327900717",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-03-26",
+"rcept_no": "20260326902437",
+"title": "대표이사변경"
+},
+{
+"date": "2026-03-26",
+"rcept_no": "20260326901721",
+"title": "정기주주총회결과"
+},
+{
+"date": "2026-03-16",
+"rcept_no": "20260316902220",
+"title": "감사보고서제출"
+},
+{
+"date": "2026-02-27",
+"rcept_no": "20260227900646",
+"title": "주주총회소집결의"
+},
+{
+"date": "2026-02-24",
+"rcept_no": "20260224900508",
+"title": "매출액또는손익구조30%(대규모법인은15%)이상변동"
+},
+{
+"date": "2025-12-15",
+"rcept_no": "20251215900744",
+"title": "주주명부폐쇄기간또는기준일설정"
+}
+],
+"employees": {
+"count": 210,
+"date": "2025-12-31",
+"rcept_no": "20260318001246",
+"salary": 60371429,
+"tenure": 5.6
+},
+"fetched": "2026-12-01",
+"finance": {
+"basis": "연결",
+"rcept_no": "20260318001246",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 12879225237,
+"operating": 8571578913,
+"revenue": 255182306180,
+"year": 2023
+},
+{
+"net": 12926037556,
+"operating": 10599506307,
+"revenue": 211241210832,
+"year": 2024
+},
+{
+"net": 28984367217,
+"operating": 16989848287,
+"revenue": 272629978227,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "(주)샘텍",
+"rate": 50.22,
 "rule": 2,
 "source": "사업보고서 최대주주"
 },
@@ -93830,6 +94264,24 @@
 "finance": null,
 "v": 3
 },
+"01216732": {
+"company": {
+"bizr_no": "1388140475",
+"ceo": "송 영 화",
+"founded": "2007-05-09",
+"homepage": "https://www.dssemicon.com",
+"industry_code": "29271",
+"jurir_no": "1341110154174",
+"market": "기타",
+"name": "주식회사 디에스세미콘",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": null,
+"v": 4
+},
 "01217014": {
 "company": {
 "bizr_no": "3178116772",
@@ -96100,14 +96552,34 @@
 },
 "disclosures": [
 {
+"date": "2026-11-27",
+"rcept_no": "20261127900659",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
 "date": "2026-10-12",
 "rcept_no": "20261012900139",
 "title": "기업설명회(IR)개최"
 },
 {
-"date": "2026-09-29",
-"rcept_no": "20260929900362",
+"date": "2026-09-28",
+"rcept_no": "20260928900206",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-09-04",
+"rcept_no": "20260904900279",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-08-27",
+"rcept_no": "20260827900136",
 "title": "단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-08-24",
+"rcept_no": "20260824900149",
+"title": "기업설명회(IR)개최"
 },
 {
 "date": "2026-08-13",
@@ -96118,6 +96590,31 @@
 "date": "2026-08-13",
 "rcept_no": "20260813000710",
 "title": "주요사항보고서(자기주식취득신탁계약해지결정)"
+},
+{
+"date": "2026-07-30",
+"rcept_no": "20260730900683",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-07-09",
+"rcept_no": "20260709900140",
+"title": "[기재정정]단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-06-22",
+"rcept_no": "20260622900216",
+"title": "기업설명회(IR)개최"
+},
+{
+"date": "2026-06-12",
+"rcept_no": "20260612901084",
+"title": "단일판매ㆍ공급계약체결"
+},
+{
+"date": "2026-05-11",
+"rcept_no": "20260511900176",
+"title": "기업설명회(IR)개최"
 },
 {
 "date": "2026-04-14",
@@ -96162,7 +96659,7 @@
 "salary": 57186557,
 "tenure": 2.5
 },
-"fetched": "2026-10-21",
+"fetched": "2026-12-01",
 "finance": {
 "basis": "연결",
 "rcept_no": "20260320000994",
@@ -96196,7 +96693,7 @@
 "rule": 2,
 "source": "사업보고서 최대주주"
 },
-"v": 3
+"v": 4
 },
 "01259214": {
 "company": {
@@ -100602,6 +101099,49 @@
 "finance": null,
 "v": 3
 },
+"01326701": {
+"company": {
+"bizr_no": "3328700567",
+"ceo": "김민철",
+"founded": "2016-12-01",
+"homepage": "https://www.crikorea.com",
+"industry_code": "75122",
+"jurir_no": "1101116247468",
+"market": "기타",
+"name": "(주)크릭앤리버엔터테인먼트",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260407001703",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 10711667,
+"operating": -81135660,
+"revenue": 27983599629,
+"year": 2024
+},
+{
+"net": -207152633,
+"operating": -360068807,
+"revenue": 28239250727,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "일본국법인 주식회사 크릭앤리버 중간지배기업 (주)크릭앤리버코리아 기타 Leading Edge Co",
+"rule": 2,
+"source": "감사보고서 지배기업"
+},
+"v": 4
+},
 "01326792": {
 "company": {
 "bizr_no": "3028700950",
@@ -101443,6 +101983,62 @@
 "foreign": null,
 "name": "최우식",
 "rate": 13.63,
+"rule": 2,
+"source": "사업보고서 최대주주"
+},
+"v": 4
+},
+"01344840": {
+"company": {
+"bizr_no": "8538600844",
+"ceo": "박정복",
+"founded": "2017-08-01",
+"homepage": "https://www.medpark.kr",
+"industry_code": "21309",
+"jurir_no": "1801111108520",
+"market": "기타",
+"name": "(주)메드파크",
+"stock_code": null
+},
+"disclosures": [],
+"employees": {
+"count": 130,
+"date": "2025-12-31",
+"rcept_no": "20260330001759",
+"salary": 46497954,
+"tenure": 1.9
+},
+"fetched": "2026-12-01",
+"finance": {
+"basis": "별도",
+"rcept_no": "20260330001759",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 831104677,
+"operating": -466719771,
+"revenue": 7388846534,
+"year": 2023
+},
+{
+"net": 322048629,
+"operating": 282896290,
+"revenue": 12615421674,
+"year": 2024
+},
+{
+"net": -1232337686,
+"operating": -1132303742,
+"revenue": 14933437540,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "박정복",
+"rate": 48.66,
 "rule": 2,
 "source": "사업보고서 최대주주"
 },
@@ -106377,6 +106973,49 @@
 },
 "v": 4
 },
+"01435920": {
+"company": {
+"bizr_no": "5028616545",
+"ceo": "유충식",
+"founded": "2012-04-09",
+"homepage": "https://www.imds.co.kr",
+"industry_code": "62010",
+"jurir_no": "1701110457508",
+"market": "기타",
+"name": "주식회사 아이엠데이터시스템",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260331004108",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 1027047723,
+"operating": 1078731668,
+"revenue": 25455712993,
+"year": 2024
+},
+{
+"net": 651955467,
+"operating": 606818346,
+"revenue": 22643237755,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "인 ㈜아이엠금융지주가 100% 보유하고 있습니다",
+"rule": 2,
+"source": "감사보고서 지배기업"
+},
+"v": 4
+},
 "01436637": {
 "company": {
 "bizr_no": "2618701129",
@@ -106621,6 +107260,49 @@
 "employees": null,
 "fetched": "2026-11-02",
 "finance": null,
+"v": 4
+},
+"01445574": {
+"company": {
+"bizr_no": "5588801258",
+"ceo": "정성남",
+"founded": "2018-12-14",
+"homepage": null,
+"industry_code": "74100",
+"jurir_no": "2055110059643",
+"market": "기타",
+"name": "에이플 주식회사",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260401004312",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 2403678,
+"operating": 71844926,
+"revenue": 16626880302,
+"year": 2024
+},
+{
+"net": 424465400,
+"operating": 350874202,
+"revenue": 17405829413,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "한국농수산식품유통공사(지분율 100%)",
+"rule": 2,
+"source": "감사보고서 지배기업"
+},
 "v": 4
 },
 "01446412": {
@@ -119424,6 +120106,60 @@
 "owner": null,
 "v": 4
 },
+"01636495": {
+"company": {
+"bizr_no": "7828601726",
+"ceo": "박민규",
+"founded": "2020-03-25",
+"homepage": "https://www.anewgolf.com",
+"industry_code": "46413",
+"jurir_no": "1101117438850",
+"market": "기타",
+"name": "주식회사 큐앤드비인터내셔날",
+"stock_code": null
+},
+"disclosures": [
+{
+"date": "2026-10-07",
+"rcept_no": "20261007000524",
+"title": "영업양수결정"
+},
+{
+"date": "2026-10-07",
+"rcept_no": "20261007000513",
+"title": "[기재정정]영업양수결정"
+}
+],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260410001050",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 4350634064,
+"operating": 5527756759,
+"revenue": 69198050843,
+"year": 2024
+},
+{
+"net": 9257663647,
+"operating": 11263998282,
+"revenue": 97424324152,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "개별재무제표의 당기순손익 및 순자산이 연결재무제표의 당기순손익 및 순자산에 대한 지배기업의 지분과 일치하도록 회계처리하고 있습니다",
+"rule": 2,
+"source": "감사보고서 지배기업"
+},
+"v": 4
+},
 "01636565": {
 "company": {
 "bizr_no": "1248685425",
@@ -120502,6 +121238,44 @@
 "finance": null,
 "v": 3
 },
+"01653836": {
+"company": {
+"bizr_no": "2148878503",
+"ceo": "김성필",
+"founded": "2011-06-01",
+"homepage": null,
+"industry_code": "47912",
+"jurir_no": "1101114613778",
+"market": "기타",
+"name": "(주)윈큐브마케팅",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260403002377",
+"revenue_name": "영업수익",
+"year": 2025,
+"years": [
+{
+"net": -2487131339,
+"operating": -2592829661,
+"revenue": 19192450430,
+"year": 2024
+},
+{
+"net": 323020631,
+"operating": 1068135873,
+"revenue": 13306907837,
+"year": 2025
+}
+]
+},
+"owner": null,
+"v": 4
+},
 "01654190": {
 "company": {
 "bizr_no": "1398135320",
@@ -121179,9 +121953,52 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-10-21",
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260325000671",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 1902684255,
+"operating": 1814626078,
+"revenue": 29737091935,
+"year": 2024
+},
+{
+"net": 3685393735,
+"operating": 4432891812,
+"revenue": 31519923822,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "(상위지배기업 및 그 관계기업 포함) 지배기업의 종속기업",
+"rule": 2,
+"source": "감사보고서 지배기업"
+},
+"v": 4
+},
+"01679135": {
+"company": {
+"bizr_no": "2018186406",
+"ceo": "김기환",
+"founded": "2004-04-01",
+"homepage": "https://www.morningin.co.kr:9415/index.html",
+"industry_code": "75122",
+"jurir_no": "1101112981789",
+"market": "기타",
+"name": "(주) 모닝인",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
 "finance": null,
-"v": 3
+"v": 4
 },
 "01679649": {
 "company": {
@@ -121996,6 +122813,49 @@
 "owner": null,
 "v": 4
 },
+"01706509": {
+"company": {
+"bizr_no": "1058768437",
+"ceo": "박주흠",
+"founded": "2012-02-27",
+"homepage": "https://www.dabeeo.com",
+"industry_code": "58222",
+"jurir_no": "1101114805995",
+"market": "기타",
+"name": "(주) 다비오",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260407002409",
+"revenue_name": "영업수익",
+"year": 2025,
+"years": [
+{
+"net": -7294117723,
+"operating": -5951746448,
+"revenue": 4779239572,
+"year": 2024
+},
+{
+"net": -3473365065,
+"operating": -4399814225,
+"revenue": 9251388606,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "없습니다",
+"rule": 2,
+"source": "감사보고서 지배기업"
+},
+"v": 4
+},
 "01709065": {
 "company": {
 "bizr_no": "4418601015",
@@ -122460,6 +123320,44 @@
 "fetched": "2026-10-21",
 "finance": null,
 "v": 3
+},
+"01719716": {
+"company": {
+"bizr_no": "2198703053",
+"ceo": "김수훤, 박병욱, 안대호",
+"founded": "2022-11-30",
+"homepage": null,
+"industry_code": "72111",
+"jurir_no": "1101118489399",
+"market": "기타",
+"name": "주식회사 나우동인건축사사무소",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260409002634",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 7562641431,
+"operating": 6950640727,
+"revenue": 72199307045,
+"year": 2024
+},
+{
+"net": 1090673257,
+"operating": 1038246555,
+"revenue": 81284103024,
+"year": 2025
+}
+]
+},
+"owner": null,
+"v": 4
 },
 "01720934": {
 "company": {
@@ -127651,6 +128549,44 @@
 "finance": null,
 "v": 3
 },
+"01820632": {
+"company": {
+"bizr_no": "2148853481",
+"ceo": "한기하",
+"founded": "2010-01-11",
+"homepage": "https://www.snutcnt.com",
+"industry_code": "465",
+"jurir_no": "1101114258748",
+"market": "기타",
+"name": "주식회사 에스엔유티씨엔티",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260401003293",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 2917980054,
+"operating": 3161377761,
+"revenue": 60524054277,
+"year": 2024
+},
+{
+"net": 629719941,
+"operating": 1022990042,
+"revenue": 42623866906,
+"year": 2025
+}
+]
+},
+"owner": null,
+"v": 4
+},
 "01822904": {
 "company": {
 "bizr_no": "1108603685",
@@ -127940,6 +128876,44 @@
 "rule": 2,
 "source": "감사보고서 지배기업"
 },
+"v": 4
+},
+"01825390": {
+"company": {
+"bizr_no": "2108129054",
+"ceo": "최선임",
+"founded": "2000-04-04",
+"homepage": null,
+"industry_code": "26521",
+"jurir_no": "1101111930349",
+"market": "기타",
+"name": "주식회사 인터패스",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260409003087",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": -383852749,
+"operating": 691075324,
+"revenue": 11878455187,
+"year": 2024
+},
+{
+"net": 187576803,
+"operating": -51853957,
+"revenue": 8180252984,
+"year": 2025
+}
+]
+},
+"owner": null,
 "v": 4
 },
 "01825415": {
@@ -128716,6 +129690,44 @@
 "owner": null,
 "v": 4
 },
+"01833742": {
+"company": {
+"bizr_no": "1198682412",
+"ceo": "윤훈주",
+"founded": "2014-01-14",
+"homepage": "https://www.sundosoft.co.kr",
+"industry_code": "58222",
+"jurir_no": "1101115315539",
+"market": "기타",
+"name": "(주)선도소프트",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20250403003537",
+"revenue_name": "매출액",
+"year": 2024,
+"years": [
+{
+"net": 2732692283,
+"operating": 548797617,
+"revenue": 6282833069,
+"year": 2023
+},
+{
+"net": 742718875,
+"operating": 837722397,
+"revenue": 7285811610,
+"year": 2024
+}
+]
+},
+"owner": null,
+"v": 4
+},
 "01833964": {
 "company": {
 "bizr_no": "1218640924",
@@ -129231,6 +130243,24 @@
 ]
 },
 "owner": null,
+"v": 4
+},
+"01846393": {
+"company": {
+"bizr_no": "3148193066",
+"ceo": "이성한",
+"founded": "2007-10-01",
+"homepage": null,
+"industry_code": "58222",
+"jurir_no": "1601110231186",
+"market": "기타",
+"name": "주식회사 지오아이티",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": null,
 "v": 4
 },
 "01846481": {
@@ -130688,6 +131718,44 @@
 "owner": null,
 "v": 4
 },
+"01885046": {
+"company": {
+"bizr_no": "3848801400",
+"ceo": "유승완",
+"founded": "2019-01-31",
+"homepage": null,
+"industry_code": "4644",
+"jurir_no": "1101117002176",
+"market": "기타",
+"name": "주식회사 블리몽키즈",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260410002287",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 5243773731,
+"operating": 4107369952,
+"revenue": 23726181831,
+"year": 2024
+},
+{
+"net": 1878887125,
+"operating": 2563960880,
+"revenue": 23036341713,
+"year": 2025
+}
+]
+},
+"owner": null,
+"v": 4
+},
 "01885286": {
 "company": {
 "bizr_no": "1548100795",
@@ -131588,6 +132656,44 @@
 "owner": null,
 "v": 4
 },
+"01913631": {
+"company": {
+"bizr_no": "4678800370",
+"ceo": "오영근",
+"founded": "2016-04-26",
+"homepage": null,
+"industry_code": "47912",
+"jurir_no": "1101116043410",
+"market": "기타",
+"name": "주식회사 인터오리진아이엔씨",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260406000591",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 1123602313,
+"operating": 1614567054,
+"revenue": 15785842345,
+"year": 2024
+},
+{
+"net": 1361504406,
+"operating": 1746205701,
+"revenue": 11811466884,
+"year": 2025
+}
+]
+},
+"owner": null,
+"v": 4
+},
 "01914551": {
 "company": {
 "bizr_no": "8928802405",
@@ -132052,6 +133158,49 @@
 },
 "v": 4
 },
+"01922426": {
+"company": {
+"bizr_no": "4238600075",
+"ceo": "최준혁,용성남",
+"founded": "2015-03-25",
+"homepage": null,
+"industry_code": "46",
+"jurir_no": "1101115676600",
+"market": "기타",
+"name": "주식회사 캐스팅 엔",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260409001858",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 42777703,
+"operating": 77039405,
+"revenue": 11950625219,
+"year": 2024
+},
+{
+"net": -5357270643,
+"operating": -5073396677,
+"revenue": 14338991437,
+"year": 2025
+}
+]
+},
+"owner": {
+"foreign": null,
+"name": "금융자산 양도 후 양도자산에 대한 권리를 행사할 수 없고",
+"rule": 2,
+"source": "감사보고서 지배기업"
+},
+"v": 4
+},
 "01922949": {
 "company": {
 "bizr_no": "1288617711",
@@ -132411,6 +133560,44 @@
 "operating": 199653971,
 "revenue": 8090895142,
 "year": 2025
+}
+]
+},
+"owner": null,
+"v": 4
+},
+"01936340": {
+"company": {
+"bizr_no": "3058186921",
+"ceo": "임선묵",
+"founded": "2007-05-01",
+"homepage": "https://datagen.co.kr",
+"industry_code": "62",
+"jurir_no": "1601110223737",
+"market": "기타",
+"name": "(주)데이터젠",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20250630000786",
+"revenue_name": "매출액",
+"year": 2024,
+"years": [
+{
+"net": -699299901,
+"operating": 80551905,
+"revenue": 1575275300,
+"year": 2023
+},
+{
+"net": 939242190,
+"operating": 1114101282,
+"revenue": 2156263714,
+"year": 2024
 }
 ]
 },
@@ -133588,6 +134775,24 @@
 "finance": null,
 "v": 4
 },
+"01995325": {
+"company": {
+"bizr_no": "7858103432",
+"ceo": "도세호",
+"founded": "2026-01-01",
+"homepage": null,
+"industry_code": "1060",
+"jurir_no": "1311110078346",
+"market": "기타",
+"name": "(주)파리크라상",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
+"finance": null,
+"v": 4
+},
 "01996014": {
 "company": {
 "bizr_no": "4528601771",
@@ -133945,6 +135150,24 @@
 "disclosures": [],
 "employees": null,
 "fetched": "2026-11-07",
+"finance": null,
+"v": 4
+},
+"02012106": {
+"company": {
+"bizr_no": "2678803103",
+"ceo": "김왕산, 윤양효",
+"founded": "2024-01-17",
+"homepage": null,
+"industry_code": "71531",
+"jurir_no": "2850110555570",
+"market": "기타",
+"name": "주식회사 담가",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-01",
 "finance": null,
 "v": 4
 },

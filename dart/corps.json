@@ -560,6 +560,14 @@
 "mv": 6,
 "why": "none"
 },
+"im데이터시스템": {
+"checked": "2026-12-01",
+"corp_code": "01435920",
+"corp_name": "아이엠데이터시스템",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "im뱅크": {
 "checked": "2026-10-23",
 "corp_code": "00109019",
@@ -725,6 +733,14 @@
 "corp_code": null,
 "mv": 6,
 "why": "none"
+},
+"kms제약": {
+"checked": "2026-12-01",
+"corp_code": "00677282",
+"corp_name": "케이엠에스제약",
+"how": "name",
+"mv": 6,
+"stock_code": null
 },
 "kstec": {
 "checked": "2026-10-23",
@@ -1080,6 +1096,12 @@
 "mv": 6,
 "why": "none"
 },
+"nice지니데이타": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "nice평가정보": {
 "checked": "2026-10-23",
 "corp_code": "00158325",
@@ -1300,7 +1322,7 @@
 "stock_code": null
 },
 "sk에코플랜트머티리얼즈": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -1503,7 +1525,7 @@
 "why": "none"
 },
 "wellcom": {
-"checked": "2026-10-29",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -1613,7 +1635,13 @@
 "why": "none"
 },
 "가톨릭대학교": {
-"checked": "2026-10-24",
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"가톨릭대학교성심교정": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -1632,6 +1660,12 @@
 },
 "감사원감사연구원": {
 "checked": "2026-11-13",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"감소프트": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -1747,7 +1781,7 @@
 "why": "none"
 },
 "경북대학교병원": {
-"checked": "2026-10-31",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -2205,6 +2239,12 @@
 "mv": 6,
 "why": "none"
 },
+"굳프렌즈": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "굿리치": {
 "checked": "2026-10-23",
 "corp_code": "00965196",
@@ -2493,6 +2533,12 @@
 "mv": 6,
 "why": "none"
 },
+"기계설비신문": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "기산전자": {
 "checked": "2026-10-22",
 "corp_code": "00876218",
@@ -2608,6 +2654,14 @@
 "mv": 6,
 "stock_code": null
 },
+"나우동인건축사사무소": {
+"checked": "2026-12-01",
+"corp_code": "01719716",
+"corp_name": "나우동인건축사사무소",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "나우시스템": {
 "checked": "2026-11-10",
 "corp_code": null,
@@ -2640,6 +2694,12 @@
 },
 "나이스평가정보": {
 "checked": "2026-11-28",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"나인다세해": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -2899,6 +2959,12 @@
 "mv": 6,
 "why": "none"
 },
+"넥스트리서치": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "넥스트증권": {
 "checked": "2026-10-23",
 "corp_code": "00251349",
@@ -3056,6 +3122,12 @@
 "how": "name",
 "mv": 6,
 "stock_code": null
+},
+"노크엔터테인먼트": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "노타": {
 "checked": "2026-10-23",
@@ -3444,6 +3516,14 @@
 "mv": 6,
 "stock_code": null
 },
+"다비오": {
+"checked": "2026-12-01",
+"corp_code": "01706509",
+"corp_name": "다비오",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "다비치안경체인": {
 "checked": "2026-10-23",
 "corp_code": "01336726",
@@ -3634,6 +3714,14 @@
 "mv": 6,
 "why": "none"
 },
+"담가": {
+"checked": "2026-12-01",
+"corp_code": "02012106",
+"corp_name": "담가",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "닷코": {
 "checked": "2026-11-22",
 "corp_code": null,
@@ -3667,6 +3755,12 @@
 },
 "대구경북과학기술원": {
 "checked": "2026-11-30",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"대구디지털혁신진흥원": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -3734,7 +3828,7 @@
 "stock_code": "016710"
 },
 "대신엔에스": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -4025,6 +4119,12 @@
 "mv": 6,
 "why": "none"
 },
+"더앤비": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "더앤트": {
 "checked": "2026-11-22",
 "corp_code": null,
@@ -4284,6 +4384,14 @@
 "corp_code": null,
 "mv": 6,
 "why": "none"
+},
+"데이터젠": {
+"checked": "2026-12-01",
+"corp_code": "01936340",
+"corp_name": "데이터젠",
+"how": "name",
+"mv": 6,
+"stock_code": null
 },
 "데이터케어": {
 "checked": "2026-11-03",
@@ -4776,7 +4884,7 @@
 "stock_code": "060570"
 },
 "드림에이치알": {
-"checked": "2026-10-30",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -4910,7 +5018,7 @@
 "why": "none"
 },
 "디써클": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -4972,6 +5080,14 @@
 "corp_code": null,
 "mv": 6,
 "why": "none"
+},
+"디에스세미콘": {
+"checked": "2026-12-01",
+"corp_code": "01216732",
+"corp_name": "디에스세미콘",
+"how": "name",
+"mv": 6,
+"stock_code": null
 },
 "디에스앤지": {
 "checked": "2026-11-22",
@@ -5503,6 +5619,12 @@
 "mv": 6,
 "why": "none"
 },
+"라온옵틱스": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "라온피플": {
 "checked": "2026-10-23",
 "corp_code": "01251489",
@@ -5854,7 +5976,7 @@
 "stock_code": "038390"
 },
 "레디아테크놀러지": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -7152,7 +7274,7 @@
 "why": "none"
 },
 "맨쉬컨설팅": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -7290,6 +7412,14 @@
 "corp_code": null,
 "mv": 6,
 "why": "none"
+},
+"메드파크": {
+"checked": "2026-12-01",
+"corp_code": "01344840",
+"corp_name": "메드파크",
+"how": "name",
+"mv": 6,
+"stock_code": null
 },
 "메디라인액티브코리아": {
 "checked": "2026-10-23",
@@ -7708,14 +7838,34 @@
 "mv": 6,
 "stock_code": null
 },
+"모닝인": {
+"checked": "2026-12-01",
+"corp_code": "01679135",
+"corp_name": "모닝인",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "모다플": {
 "checked": "2026-11-22",
 "corp_code": null,
 "mv": 6,
 "why": "none"
 },
+"모두ai": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "모두싸인": {
 "checked": "2026-11-22",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"모두에이아이moduai": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -8078,6 +8228,14 @@
 "mv": 6,
 "stock_code": null
 },
+"미디어윌네트웍스알바천국": {
+"checked": "2026-12-01",
+"corp_code": "00966618",
+"corp_name": "미디어윌네트웍스",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "미디어이야기": {
 "checked": "2026-11-22",
 "corp_code": null,
@@ -8258,8 +8416,14 @@
 "mv": 6,
 "why": "none"
 },
+"민들레랩스": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "민컴퍼니": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -8292,6 +8456,12 @@
 },
 "바로에이아이": {
 "checked": "2026-10-23",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"바로입찰": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -9530,6 +9700,14 @@
 "mv": 6,
 "stock_code": null
 },
+"블리몽키즈": {
+"checked": "2026-12-01",
+"corp_code": "01885046",
+"corp_name": "블리몽키즈",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "블리츠다이나믹스": {
 "checked": "2026-10-23",
 "corp_code": "02018544",
@@ -9863,7 +10041,7 @@
 "why": "none"
 },
 "비주얼바이브": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -10206,6 +10384,12 @@
 "mv": 6,
 "why": "none"
 },
+"산본제일병원": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "산일전기": {
 "checked": "2026-10-23",
 "corp_code": "00366438",
@@ -10213,6 +10397,12 @@
 "how": "name",
 "mv": 6,
 "stock_code": "062040"
+},
+"산청한일노인통합지원센터": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "삼건이엔씨": {
 "checked": "2026-11-22",
@@ -10518,6 +10708,12 @@
 "mv": 6,
 "why": "none"
 },
+"생명과기술": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "생물학연구정보센터": {
 "checked": "2026-11-22",
 "corp_code": null,
@@ -10738,6 +10934,14 @@
 "mv": 6,
 "why": "none"
 },
+"선도소프트": {
+"checked": "2026-12-01",
+"corp_code": "01833742",
+"corp_name": "선도소프트",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "선명씨앤피": {
 "checked": "2026-10-23",
 "corp_code": "00985206",
@@ -10775,7 +10979,7 @@
 "why": "none"
 },
 "성우정보": {
-"checked": "2026-10-31",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -10973,6 +11177,12 @@
 "how": "name",
 "mv": 6,
 "stock_code": null
+},
+"세친구": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "세카": {
 "checked": "2026-11-22",
@@ -11245,6 +11455,12 @@
 "mv": 6,
 "stock_code": "248070"
 },
+"솔루투스": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "솔리데오": {
 "checked": "2026-10-23",
 "corp_code": "01458949",
@@ -11269,6 +11485,12 @@
 },
 "솔빛시스템": {
 "checked": "2026-11-22",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"솔위드": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -11407,6 +11629,12 @@
 },
 "순천향대학교부속부천병원": {
 "checked": "2026-11-05",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"순한연구소": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -11793,6 +12021,12 @@
 "mv": 6,
 "why": "none"
 },
+"스킨서울": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "스킨서울랩": {
 "checked": "2026-11-07",
 "corp_code": null,
@@ -11871,6 +12105,12 @@
 },
 "스텔라데브": {
 "checked": "2026-11-03",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"스텔라앤": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -12202,7 +12442,7 @@
 "why": "none"
 },
 "시에라베이스": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -12618,11 +12858,23 @@
 "mv": 6,
 "why": "none"
 },
+"씨그래스": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "씨날릭틱스": {
 "checked": "2026-11-11",
 "corp_code": null,
 "mv": 6,
 "why": "none"
+},
+"씨넷": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "ambiguous"
 },
 "씨더블유피": {
 "checked": "2026-11-23",
@@ -13073,6 +13325,12 @@
 "corp_code": null,
 "mv": 5,
 "why": "none"
+},
+"아리온": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "ambiguous"
 },
 "아마존": {
 "checked": "2026-11-22",
@@ -13818,6 +14076,12 @@
 "mv": 6,
 "stock_code": null
 },
+"아인텔서비스": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "아일리스프런티어": {
 "checked": "2026-11-18",
 "corp_code": null,
@@ -14014,6 +14278,12 @@
 "mv": 6,
 "stock_code": null
 },
+"알고리즘랩스": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "알고링크": {
 "checked": "2026-11-30",
 "corp_code": null,
@@ -14158,7 +14428,7 @@
 "why": "none"
 },
 "알티시스템": {
-"checked": "2026-10-31",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -14653,7 +14923,7 @@
 "why": "none"
 },
 "에너제닉": {
-"checked": "2026-10-28",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -14996,6 +15266,14 @@
 "mv": 6,
 "stock_code": null
 },
+"에스엔유티씨엔티": {
+"checked": "2026-12-01",
+"corp_code": "01820632",
+"corp_name": "에스엔유티씨엔티",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "에스엘": {
 "checked": "2026-10-29",
 "corp_code": "00125521",
@@ -15152,6 +15430,12 @@
 },
 "에스티로직기업부설연구소": {
 "checked": "2026-10-23",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"에스프로넥스트": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -15634,6 +15918,12 @@
 "mv": 6,
 "stock_code": "495900"
 },
+"에이오디컨설팅": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "에이오팜": {
 "checked": "2026-11-22",
 "corp_code": null,
@@ -15895,7 +16185,13 @@
 "why": "none"
 },
 "에이치제이네트웍스": {
-"checked": "2026-10-27",
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"에이치케이앤씨": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -15999,6 +16295,20 @@
 "corp_code": null,
 "mv": 6,
 "why": "none"
+},
+"에이포랩": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"에이플": {
+"checked": "2026-12-01",
+"corp_code": "01445574",
+"corp_name": "에이플",
+"how": "name",
+"mv": 6,
+"stock_code": null
 },
 "에이플라": {
 "checked": "2026-11-22",
@@ -16591,7 +16901,7 @@
 "stock_code": null
 },
 "엔트로정보기술": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -16724,6 +17034,14 @@
 "mv": 6,
 "stock_code": "079550"
 },
+"엘아이지시스템": {
+"checked": "2026-12-01",
+"corp_code": "00833213",
+"corp_name": "엘아이지시스템",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "엘앤비": {
 "checked": "2026-11-27",
 "corp_code": "01695717",
@@ -16845,6 +17163,12 @@
 "how": "name",
 "mv": 6,
 "stock_code": null
+},
+"엠비이": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "엠씨엠코리아": {
 "checked": "2026-10-23",
@@ -16968,6 +17292,14 @@
 "mv": 6,
 "why": "none"
 },
+"엠코리아": {
+"checked": "2026-12-01",
+"corp_code": "00930701",
+"corp_name": "엠코리아",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "엠큐닉": {
 "checked": "2026-10-23",
 "corp_code": "01788576",
@@ -17003,6 +17335,12 @@
 "how": "name",
 "mv": 6,
 "stock_code": null
+},
+"엠트리센": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "엠티씨엠": {
 "checked": "2026-10-23",
@@ -17117,7 +17455,7 @@
 "why": "none"
 },
 "영성미디어": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -17215,7 +17553,7 @@
 "stock_code": null
 },
 "오륜디지탈": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -17484,6 +17822,12 @@
 "mv": 6,
 "why": "none"
 },
+"오픈웍스": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "오피유커스": {
 "checked": "2026-10-23",
 "corp_code": null,
@@ -17577,7 +17921,7 @@
 "why": "none"
 },
 "올리브인터넷": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -17681,6 +18025,14 @@
 "corp_code": null,
 "mv": 6,
 "why": "none"
+},
+"와이씨": {
+"checked": "2026-12-01",
+"corp_code": "01109539",
+"corp_name": "와이씨",
+"how": "name",
+"mv": 6,
+"stock_code": "232140"
 },
 "와이씨켐": {
 "checked": "2026-11-28",
@@ -17930,6 +18282,12 @@
 },
 "울산과학기술원": {
 "checked": "2026-11-13",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"울산광역시": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -18472,6 +18830,14 @@
 "mv": 6,
 "why": "none"
 },
+"윈큐브마케팅": {
+"checked": "2026-12-01",
+"corp_code": "01653836",
+"corp_name": "윈큐브마케팅",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "윈텍오토메이션": {
 "checked": "2026-10-23",
 "corp_code": "01751183",
@@ -18561,6 +18927,12 @@
 "corp_code": null,
 "mv": 6,
 "why": "ambiguous"
+},
+"유니온리서치": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "유니온시스템즈": {
 "checked": "2026-10-29",
@@ -18707,7 +19079,7 @@
 "why": "none"
 },
 "유비아이리스": {
-"checked": "2026-10-28",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -19634,6 +20006,12 @@
 "mv": 6,
 "why": "none"
 },
+"인브레인": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "인사이터": {
 "checked": "2026-10-23",
 "corp_code": null,
@@ -19834,6 +20212,22 @@
 "mv": 6,
 "stock_code": null
 },
+"인터오리진아이엔씨": {
+"checked": "2026-12-01",
+"corp_code": "01913631",
+"corp_name": "인터오리진아이엔씨",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
+"인터패스": {
+"checked": "2026-12-01",
+"corp_code": "01825390",
+"corp_name": "인터패스",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "인텍솔루션": {
 "checked": "2026-11-22",
 "corp_code": null,
@@ -19895,7 +20289,7 @@
 "why": "none"
 },
 "인포그랩": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -20470,6 +20864,12 @@
 "mv": 6,
 "why": "none"
 },
+"제이엔비의원": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "제이엔테크놀러지": {
 "checked": "2026-10-31",
 "corp_code": "01777598",
@@ -20734,6 +21134,12 @@
 "mv": 6,
 "why": "none"
 },
+"주아링크": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "주원에이텍": {
 "checked": "2026-10-23",
 "corp_code": null,
@@ -20808,6 +21214,12 @@
 },
 "지니파이": {
 "checked": "2026-11-22",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"지디트레이드": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -21018,6 +21430,14 @@
 "mv": 6,
 "stock_code": null
 },
+"지오아이티": {
+"checked": "2026-12-01",
+"corp_code": "01846393",
+"corp_name": "지오아이티",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "지오캡쳐": {
 "checked": "2026-11-22",
 "corp_code": null,
@@ -21095,7 +21515,7 @@
 "stock_code": null
 },
 "지티아이씨": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -21486,6 +21906,14 @@
 "mv": 6,
 "why": "none"
 },
+"캐스팅엔": {
+"checked": "2026-12-01",
+"corp_code": "01922426",
+"corp_name": "캐스팅엔",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "캐치잇플레이": {
 "checked": "2026-11-16",
 "corp_code": null,
@@ -21515,6 +21943,12 @@
 },
 "캠버": {
 "checked": "2026-10-30",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"캠아이": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -21957,6 +22391,14 @@
 "mv": 6,
 "stock_code": null
 },
+"케이엠에스제약": {
+"checked": "2026-12-01",
+"corp_code": "00677282",
+"corp_name": "케이엠에스제약",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "케이와이씨지": {
 "checked": "2026-11-03",
 "corp_code": null,
@@ -21970,7 +22412,7 @@
 "why": "none"
 },
 "케이원파트너스컴퍼니": {
-"checked": "2026-10-24",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -22323,7 +22765,7 @@
 "why": "none"
 },
 "코멘토": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -22813,6 +23255,14 @@
 "mv": 6,
 "stock_code": null
 },
+"큐앤드비인터내셔날": {
+"checked": "2026-12-01",
+"corp_code": "01636495",
+"corp_name": "큐앤드비인터내셔날",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "큐엠": {
 "checked": "2026-10-23",
 "corp_code": "00563998",
@@ -23031,6 +23481,14 @@
 "mv": 6,
 "why": "none"
 },
+"크릭앤리버엔터테인먼트": {
+"checked": "2026-12-01",
+"corp_code": "01326701",
+"corp_name": "크릭앤리버엔터테인먼트",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "크몽": {
 "checked": "2026-10-23",
 "corp_code": "01369548",
@@ -23038,6 +23496,12 @@
 "how": "name",
 "mv": 6,
 "stock_code": null
+},
+"크즈흐스튜디오": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "크픽": {
 "checked": "2026-10-23",
@@ -23327,6 +23791,14 @@
 "mv": 6,
 "why": "none"
 },
+"태창이엔지": {
+"checked": "2026-12-01",
+"corp_code": "00886127",
+"corp_name": "태창이엔지",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "터닝포인트hr": {
 "checked": "2026-11-29",
 "corp_code": null,
@@ -23378,7 +23850,7 @@
 "why": "none"
 },
 "테나아이": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -23907,6 +24379,14 @@
 "mv": 6,
 "why": "none"
 },
+"티로보틱스": {
+"checked": "2026-12-01",
+"corp_code": "00867098",
+"corp_name": "티로보틱스",
+"how": "name",
+"mv": 6,
+"stock_code": "117730"
+},
 "티맵모빌리티": {
 "checked": "2026-10-23",
 "corp_code": "01523386",
@@ -23958,7 +24438,7 @@
 "why": "none"
 },
 "티아이이미지": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -24182,7 +24662,7 @@
 "why": "none"
 },
 "팀스톤": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -24284,6 +24764,14 @@
 "corp_code": null,
 "mv": 6,
 "why": "none"
+},
+"파리크라상": {
+"checked": "2026-12-01",
+"corp_code": "01995325",
+"corp_name": "파리크라상",
+"how": "name",
+"mv": 6,
+"stock_code": null
 },
 "파마브로스": {
 "checked": "2026-11-12",
@@ -24492,13 +24980,19 @@
 "why": "none"
 },
 "팜소프트": {
-"checked": "2026-10-23",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
 },
 "팜커넥트": {
 "checked": "2026-11-12",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"팜커넥팅": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -24799,6 +25293,12 @@
 "mv": 6,
 "stock_code": "168360"
 },
+"펫박스": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "펫웰비": {
 "checked": "2026-11-27",
 "corp_code": null,
@@ -25001,7 +25501,7 @@
 "why": "none"
 },
 "포인트엑스": {
-"checked": "2026-11-01",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -25144,6 +25644,12 @@
 },
 "폴스타헬스케어": {
 "checked": "2026-11-22",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"폿즈": {
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -26016,6 +26522,14 @@
 "mv": 6,
 "stock_code": null
 },
+"하나손해보험": {
+"checked": "2026-12-01",
+"corp_code": "00471891",
+"corp_name": "하나손해보험",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "하나은행": {
 "checked": "2026-10-23",
 "corp_code": "00158909",
@@ -26080,6 +26594,12 @@
 "mv": 6,
 "why": "none"
 },
+"하솜정보기술": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "하스퍼": {
 "checked": "2026-10-23",
 "corp_code": "00368889",
@@ -26113,6 +26633,14 @@
 "corp_code": null,
 "mv": 6,
 "why": "none"
+},
+"하이브": {
+"checked": "2026-12-01",
+"corp_code": "01204056",
+"corp_name": "하이브",
+"how": "listed",
+"mv": 6,
+"stock_code": "352820"
 },
 "하이브랩": {
 "checked": "2026-10-23",
@@ -26484,6 +27012,12 @@
 "mv": 6,
 "stock_code": null
 },
+"한국보훈복지의료공단": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "한국산업기술진흥원": {
 "checked": "2026-10-23",
 "corp_code": null,
@@ -26595,7 +27129,7 @@
 "stock_code": null
 },
 "한국앱티브": {
-"checked": "2026-10-29",
+"checked": "2026-12-01",
 "corp_code": null,
 "mv": 6,
 "why": "none"
@@ -26647,6 +27181,18 @@
 "how": "name",
 "mv": 6,
 "stock_code": null
+},
+"한국원양산업협회": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
+"한국유나이티드제약": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "한국응용통계연구원": {
 "checked": "2026-10-23",
@@ -26834,6 +27380,14 @@
 "mv": 6,
 "stock_code": null
 },
+"한국타이어앤테크놀로지": {
+"checked": "2026-12-01",
+"corp_code": "00937324",
+"corp_name": "한국타이어앤테크놀로지",
+"how": "name",
+"mv": 6,
+"stock_code": "161390"
+},
 "한국통계정보원": {
 "checked": "2026-11-22",
 "corp_code": null,
@@ -26986,6 +27540,12 @@
 "mv": 6,
 "why": "none"
 },
+"한미그룹": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
+},
 "한미글로벌": {
 "checked": "2026-10-23",
 "corp_code": "00413523",
@@ -27076,6 +27636,14 @@
 "mv": 6,
 "why": "none"
 },
+"한신비텍": {
+"checked": "2026-12-01",
+"corp_code": "01013214",
+"corp_name": "한신비텍",
+"how": "name",
+"mv": 6,
+"stock_code": null
+},
 "한양사이버대학교": {
 "checked": "2026-10-24",
 "corp_code": null,
@@ -27097,6 +27665,12 @@
 "how": "name",
 "mv": 6,
 "stock_code": null
+},
+"한울연구소": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "한진정보통신": {
 "checked": "2026-10-23",
@@ -27311,6 +27885,12 @@
 "how": "name",
 "mv": 6,
 "stock_code": null
+},
+"행복추구패러다임kcms": {
+"checked": "2026-12-01",
+"corp_code": null,
+"mv": 6,
+"why": "none"
 },
 "행운컴": {
 "checked": "2026-10-28",
