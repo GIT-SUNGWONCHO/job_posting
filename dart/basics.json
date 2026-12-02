@@ -3796,7 +3796,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260324000061",
@@ -3816,12 +3816,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 대신증권(주)가 작성하며 해당 지배회사의 정보는 아래와 같습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -18138,6 +18132,146 @@
 },
 "v": 4
 },
+"00138303": {
+"company": {
+"bizr_no": "2028132975",
+"ceo": "신장호",
+"founded": "1981-12-08",
+"homepage": "https://www.itcenentec.com",
+"industry_code": "62021",
+"jurir_no": "1101110307870",
+"market": "코스닥",
+"name": "(주)아이티센엔텍",
+"stock_code": "010280"
+},
+"disclosures": [
+{
+"date": "2026-10-27",
+"rcept_no": "20261027900605",
+"title": "타인에대한채무보증결정"
+},
+{
+"date": "2026-10-27",
+"rcept_no": "20261027900602",
+"title": "금전대여결정 (대여기간 연장)"
+},
+{
+"date": "2026-10-07",
+"rcept_no": "20261007000424",
+"title": "주요사항보고서(유형자산양수결정)"
+},
+{
+"date": "2026-09-30",
+"rcept_no": "20260930900846",
+"title": "타인에대한채무보증결정"
+},
+{
+"date": "2026-08-07",
+"rcept_no": "20260807900907",
+"title": "금전대여결정"
+},
+{
+"date": "2026-08-07",
+"rcept_no": "20260807900871",
+"title": "[기재정정]타인에대한채무보증결정"
+},
+{
+"date": "2026-05-27",
+"rcept_no": "20260527900774",
+"title": "단일판매ㆍ공급계약체결(자율공시)"
+},
+{
+"date": "2026-04-30",
+"rcept_no": "20260430901938",
+"title": "소속부변경"
+},
+{
+"date": "2026-04-29",
+"rcept_no": "20260429900923",
+"title": "주권매매거래정지해제 (액면병합 주권 변경상장)"
+},
+{
+"date": "2026-04-03",
+"rcept_no": "20260403901407",
+"title": "주권매매거래정지 (주식의 병합, 분할 등 전자등록 변경, 말소)"
+},
+{
+"date": "2026-03-26",
+"rcept_no": "20260326901289",
+"title": "정기주주총회결과"
+},
+{
+"date": "2026-03-18",
+"rcept_no": "20260318901224",
+"title": "감사보고서제출"
+},
+{
+"date": "2026-03-04",
+"rcept_no": "20260304901404",
+"title": "[기재정정]주주총회소집결의"
+},
+{
+"date": "2026-02-26",
+"rcept_no": "20260226900864",
+"title": "주식병합결정"
+},
+{
+"date": "2026-02-26",
+"rcept_no": "20260226900709",
+"title": "매출액또는손익구조30%(대규모법인은15%)이상변동"
+},
+{
+"date": "2026-01-12",
+"rcept_no": "20260112900500",
+"title": "타인에대한채무보증결정"
+},
+{
+"date": "2025-12-09",
+"rcept_no": "20251209900350",
+"title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정"
+},
+{
+"date": "2025-12-09",
+"rcept_no": "20251209900343",
+"title": "주주명부폐쇄기간또는기준일설정"
+}
+],
+"employees": {
+"count": 1176,
+"date": "2025-12-31",
+"rcept_no": "20260318001626",
+"salary": 66051190,
+"tenure": 3.0
+},
+"fetched": "2026-12-03",
+"finance": {
+"basis": "연결",
+"rcept_no": "20260318001626",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 4953045944,
+"operating": 8408970900,
+"revenue": 392451834235,
+"year": 2023
+},
+{
+"net": 10782856517,
+"operating": 9437606751,
+"revenue": 441775895300,
+"year": 2024
+},
+{
+"net": 21994420714,
+"operating": 20871338299,
+"revenue": 572026600945,
+"year": 2025
+}
+]
+},
+"v": 4
+},
 "00138321": {
 "company": {
 "bizr_no": "1168136684",
@@ -21038,6 +21172,43 @@
 "name": "100% 소유하고 있습니다",
 "rule": 2,
 "source": "감사보고서 지배기업"
+},
+"v": 4
+},
+"00147657": {
+"company": {
+"bizr_no": "3158119977",
+"ceo": "정연호",
+"founded": "1972-11-29",
+"homepage": "https://www.vegemil.co.kr",
+"industry_code": "11209",
+"jurir_no": "1345110000080",
+"market": "기타",
+"name": "주식회사 정·식품",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260326000217",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 5280947272,
+"operating": 5138380695,
+"revenue": 226150086487,
+"year": 2024
+},
+{
+"net": 4229789780,
+"operating": 5031213175,
+"revenue": 239268289982,
+"year": 2025
+}
+]
 },
 "v": 4
 },
@@ -34597,7 +34768,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260325000523",
@@ -34617,12 +34788,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "(주)대한항공 기타 특수관계자 한국공항(주)",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -35245,7 +35410,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260914000078",
@@ -35265,12 +35430,6 @@
 "year": 2026
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "Oracle Corporation",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -37127,6 +37286,43 @@
 },
 "v": 4
 },
+"00222781": {
+"company": {
+"bizr_no": "5138108910",
+"ceo": "반홀",
+"founded": "1995-04-20",
+"homepage": "https://www.corning.com/kr",
+"industry_code": "2312",
+"jurir_no": "1760110010831",
+"market": "기타",
+"name": "코닝정밀소재 주식회사",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260403002745",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": -524728359490,
+"operating": 175546490994,
+"revenue": 1555997025775,
+"year": 2024
+},
+{
+"net": 331493605853,
+"operating": 146868350939,
+"revenue": 1649626547703,
+"year": 2025
+}
+]
+},
+"v": 4
+},
 "00223762": {
 "company": {
 "bizr_no": "3148103453",
@@ -37289,7 +37485,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260331004681",
@@ -37309,12 +37505,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 씨제이(주)와 브랜드 사용 계약에 따라 씨제이(주)의 그룹 공동 브랜드를 사용하고 있으며",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -39173,15 +39363,9 @@
 "name": "(주)LG경영개발원",
 "stock_code": null
 },
-"disclosures": [
-{
-"date": "2025-11-28",
-"rcept_no": "20251128000346",
-"title": "비유동자산취득결정"
-}
-],
+"disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260324000404",
@@ -39202,7 +39386,6 @@
 }
 ]
 },
-"owner": null,
 "v": 4
 },
 "00243757": {
@@ -39648,6 +39831,24 @@
 "disclosures": [],
 "employees": null,
 "fetched": "2026-11-02",
+"finance": null,
+"v": 4
+},
+"00248309": {
+"company": {
+"bizr_no": "1228152715",
+"ceo": "성기석",
+"founded": "1997-02-26",
+"homepage": null,
+"industry_code": "4521",
+"jurir_no": "1201110147977",
+"market": "기타",
+"name": "한국이엠에스(주)",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -40100,7 +40301,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260410002383",
@@ -40120,12 +40321,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "AB InBev는 회사의 경영진과 종업원에 대한 주식기준보상제도를 시행하고 있습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -40961,7 +41156,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -47305,7 +47500,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -58932,7 +59127,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260414000084",
@@ -58952,12 +59147,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "Adecco Personnel Pte Ltd",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -59784,7 +59973,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260401003701",
@@ -59804,12 +59993,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "인 EQT AB와 그 종속기업 (*1) 당기 중 에스케이쉴더스 주식회사가 최상위지배기업이었던 코리아시큐리티홀딩스 주식회사를 흡수합병하였습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -62619,9 +62802,15 @@
 "name": "(주) 넥슨코리아",
 "stock_code": null
 },
-"disclosures": [],
+"disclosures": [
+{
+"date": "2026-11-03",
+"rcept_no": "20261103000256",
+"title": "채무인수결정"
+}
+],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260410002384",
@@ -62641,12 +62830,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "주식회사 엔엑스씨",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -64938,7 +65121,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260330001287",
@@ -64958,12 +65141,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "현대자동차㈜ 및 기아㈜ 등 기타특수관계자(*) (*) 당사가 속해 있는 현대자동차기업집단 소속회사가 포함되어 있습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -65754,7 +65931,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260331001961",
@@ -65774,12 +65951,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "㈜티와이홀딩스 관계기업 (유)해운대미디어플러스 기타 특수관계자 ㈜에스비에스",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -66799,7 +66970,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260410002386",
@@ -66819,12 +66990,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "주식회사 엔엑스씨",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -67748,6 +67913,43 @@
 },
 "v": 4
 },
+"00634135": {
+"company": {
+"bizr_no": "1248199619",
+"ceo": "조 용 구",
+"founded": "2002-10-21",
+"homepage": "https://www.hspressall.co.kr",
+"industry_code": "30",
+"jurir_no": "1348110075912",
+"market": "기타",
+"name": "주식회사 한성아이.엠.피",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260407003376",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": -2217973466,
+"operating": -1787203304,
+"revenue": 34560810884,
+"year": 2024
+},
+{
+"net": 515443077,
+"operating": 734041804,
+"revenue": 58277514047,
+"year": 2025
+}
+]
+},
+"v": 4
+},
 "00635000": {
 "company": {
 "bizr_no": "1298611103",
@@ -68012,7 +68214,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260325000806",
@@ -68032,12 +68234,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "(상위지배기업 및 그 관계기업 포함) 지배기업의 종속기업",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -71749,7 +71945,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260331000818",
@@ -71769,12 +71965,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "과 지배기업",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -72048,7 +72238,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260330001776",
@@ -72068,12 +72258,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 네이버 주식회사와 간이분할합병의 방식으로 흡수합병되었습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -73213,7 +73397,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-03",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260327001036",
@@ -73233,12 +73417,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "개별재무제표의 당기순손익 및 순자산이연결재무제표의 당기순손익 및 순자산에 대한 지배기업의 지분과 일치되도록 회계처리하고 있습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -74467,7 +74645,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260320000483",
@@ -74487,12 +74665,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "CJ(주)",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -77212,7 +77384,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-03",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260515003107",
@@ -77232,12 +77404,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "삼성물산㈜ 지배기업(*1) 삼성에피스홀딩스㈜ 종속기업 SAMSUNG BIOEPIS UK LIMITED",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -77741,7 +77907,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260402002344",
@@ -77761,12 +77927,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 네이버 주식회사의 보통주 주식가격을 기준으로 하는 차액결제형 주식기준보상제도를 운영하고 있습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -79787,7 +79947,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260402002378",
@@ -79807,12 +79967,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 네이버 주식회사와 종속기업 및 기타특수관계자에게 광고운영",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -81100,7 +81254,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260416000550",
@@ -81120,12 +81274,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 회사와 종속기업인 주식회사 넥스트플로어지하연구소를 합병하고 이후 라인게",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -81505,7 +81653,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260327001138",
@@ -81525,12 +81673,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "교보생명보험주식회사(지분율 100%)",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -82957,7 +83099,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260312000756",
@@ -82977,12 +83119,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "삼성전자㈜",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -83173,9 +83309,15 @@
 "name": "쿠팡 주식회사",
 "stock_code": null
 },
-"disclosures": [],
+"disclosures": [
+{
+"date": "2026-11-06",
+"rcept_no": "20261106000364",
+"title": "타법인주식및출자증권취득결정"
+}
+],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260410003542",
@@ -83195,12 +83337,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "Coupang",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -83722,7 +83858,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260706000495",
@@ -83742,12 +83878,6 @@
 "year": 2026
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "SoftBank Group Corp",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -88638,7 +88768,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260413001427",
@@ -88658,12 +88788,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "Trailblazer Ltd",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -89534,7 +89658,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260331001879",
@@ -89554,12 +89678,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "하의 사업결합동일지배기업하의 사업결합거래에 대해서는 장부가액법을 적용하여 관련 자산ㆍ부채를 재무제표상의 장부금액으로 평가하고 있습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -89595,7 +89713,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260330000672",
@@ -89615,12 +89733,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 ㈜카카오와 인프라서비스 제공 등의 사업 제휴서비스 계약을 체결하고 있습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -92047,6 +92159,256 @@
 },
 "v": 4
 },
+"01190568": {
+"company": {
+"bizr_no": "2208889441",
+"ceo": "김병훈",
+"founded": "2014-10-10",
+"homepage": "https://apr-in.com",
+"industry_code": "20423",
+"jurir_no": "1101115535012",
+"market": "유가증권",
+"name": "(주)에이피알",
+"stock_code": "278470"
+},
+"disclosures": [
+{
+"date": "2026-11-26",
+"rcept_no": "20261126800541",
+"title": "타법인주식및출자증권취득결정"
+},
+{
+"date": "2026-11-26",
+"rcept_no": "20261126000734",
+"title": "주요사항보고서(타법인주식및출자증권양수결정)"
+},
+{
+"date": "2026-11-11",
+"rcept_no": "20261111800505",
+"title": "불성실공시법인지정"
+},
+{
+"date": "2026-10-30",
+"rcept_no": "20261030800892",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-10-30",
+"rcept_no": "20261030800202",
+"title": "연결재무제표기준영업(잠정)실적(공정공시)"
+},
+{
+"date": "2026-10-20",
+"rcept_no": "20261020800767",
+"title": "불성실공시법인지정예고"
+},
+{
+"date": "2026-10-16",
+"rcept_no": "20261016800236",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-10-16",
+"rcept_no": "20261016800235",
+"title": "결산실적공시예고(안내공시)"
+},
+{
+"date": "2026-09-16",
+"rcept_no": "20260916000451",
+"title": "[첨부정정]주요사항보고서(회사합병결정)"
+},
+{
+"date": "2026-09-09",
+"rcept_no": "20260909800116",
+"title": "주주명부폐쇄기간또는기준일설정"
+},
+{
+"date": "2026-09-09",
+"rcept_no": "20260909800113",
+"title": "회사합병결정(종속회사의주요경영사항)"
+},
+{
+"date": "2026-08-27",
+"rcept_no": "20260827800431",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-08-05",
+"rcept_no": "20260805800100",
+"title": "연결재무제표기준영업(잠정)실적(공정공시)"
+},
+{
+"date": "2026-07-27",
+"rcept_no": "20260727800476",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-07-27",
+"rcept_no": "20260727800460",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-07-27",
+"rcept_no": "20260727800459",
+"title": "결산실적공시예고(안내공시)"
+},
+{
+"date": "2026-07-16",
+"rcept_no": "20260716800394",
+"title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정"
+},
+{
+"date": "2026-07-16",
+"rcept_no": "20260716800385",
+"title": "현금ㆍ현물배당결정"
+},
+{
+"date": "2026-07-16",
+"rcept_no": "20260716800373",
+"title": "[첨부정정]지속가능경영보고서등관련사항(자율공시)"
+},
+{
+"date": "2026-06-01",
+"rcept_no": "20260601801143",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-05-29",
+"rcept_no": "20260529801251",
+"title": "기업지배구조보고서공시"
+},
+{
+"date": "2026-05-15",
+"rcept_no": "20260515801640",
+"title": "최대주주등소유주식변동신고서"
+},
+{
+"date": "2026-05-07",
+"rcept_no": "20260507800150",
+"title": "연결재무제표기준영업(잠정)실적(공정공시)"
+},
+{
+"date": "2026-04-27",
+"rcept_no": "20260427800363",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-04-27",
+"rcept_no": "20260427800354",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-04-27",
+"rcept_no": "20260427800348",
+"title": "결산실적공시예고(안내공시)"
+},
+{
+"date": "2026-04-01",
+"rcept_no": "20260401800230",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-03-31",
+"rcept_no": "20260331804449",
+"title": "기업가치제고계획(자율공시)"
+},
+{
+"date": "2026-03-31",
+"rcept_no": "20260331804213",
+"title": "정기주주총회결과"
+},
+{
+"date": "2026-03-17",
+"rcept_no": "20260317801285",
+"title": "감사보고서제출"
+},
+{
+"date": "2026-02-27",
+"rcept_no": "20260227800371",
+"title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정"
+},
+{
+"date": "2026-02-27",
+"rcept_no": "20260227800370",
+"title": "현금ㆍ현물배당결정"
+},
+{
+"date": "2026-02-27",
+"rcept_no": "20260227800361",
+"title": "주주총회소집결의"
+},
+{
+"date": "2026-02-26",
+"rcept_no": "20260226800150",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-02-13",
+"rcept_no": "20260213801070",
+"title": "최대주주등소유주식변동신고서"
+},
+{
+"date": "2026-02-04",
+"rcept_no": "20260204800158",
+"title": "매출액또는손익구조30%(대규모법인은15%)이상변경"
+},
+{
+"date": "2026-02-04",
+"rcept_no": "20260204800151",
+"title": "연결재무제표기준영업(잠정)실적(공정공시)"
+},
+{
+"date": "2026-01-26",
+"rcept_no": "20260126800743",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-01-26",
+"rcept_no": "20260126800713",
+"title": "기업설명회(IR)개최(안내공시)"
+},
+{
+"date": "2026-01-26",
+"rcept_no": "20260126800706",
+"title": "결산실적공시예고(안내공시)"
+}
+],
+"employees": {
+"count": 657,
+"date": "2025-12-31",
+"rcept_no": "20260323001257",
+"salary": 95458143,
+"tenure": 2.2
+},
+"fetched": "2026-12-03",
+"finance": {
+"basis": "연결",
+"rcept_no": "20260323001257",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 81546050952,
+"operating": 104193724865,
+"revenue": 523809364559,
+"year": 2023
+},
+{
+"net": 107590435967,
+"operating": 122705544449,
+"revenue": 722753862301,
+"year": 2024
+},
+{
+"net": 289654813287,
+"operating": 365520628934,
+"revenue": 1527344973381,
+"year": 2025
+}
+]
+},
+"v": 4
+},
 "01194689": {
 "company": {
 "bizr_no": "5828100535",
@@ -94120,7 +94482,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -95668,7 +96030,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260402000372",
@@ -95688,12 +96050,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 네이버 주식회사가 회사의 주식 100%를 소유하고 있습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -98472,7 +98828,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260407002100",
@@ -98492,12 +98848,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "홍콩에서 영업을 영위하고 홍콩증권거래소에 상장된 AIA Group Limited",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -98911,7 +99261,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260703000072",
@@ -98931,12 +99281,6 @@
 "year": 2026
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "Softbank Group Corp",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -99870,7 +100214,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260406002997",
@@ -99890,12 +100234,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "(주)씨제이 - 4",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -102809,7 +103147,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260408001820",
@@ -102829,12 +103167,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 당사는 별도재무제표에서 종속기업",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -103329,7 +103661,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260401001631",
@@ -103349,12 +103681,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "인 Newberry Global Limited는 주주총회 결의에 의거하여 당사의",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -103702,7 +104028,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260319000692",
@@ -103722,12 +104048,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "(주)사람인 지배기업 24",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -106561,7 +106881,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260327000346",
@@ -106581,12 +106901,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 씨제이(주)와 브랜드 사용 계약에 따라 씨제이(주)의 그룹 공동 브랜드를 사용하고 있으며",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -106628,7 +106942,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260224002301",
@@ -106648,12 +106962,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "Concentrix Corporation",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -108298,6 +108606,43 @@
 },
 "v": 4
 },
+"01455580": {
+"company": {
+"bizr_no": "2208605258",
+"ceo": "이형세",
+"founded": "2001-02-05",
+"homepage": "https://www.tekville.com",
+"industry_code": "63991",
+"jurir_no": "1101112163907",
+"market": "기타",
+"name": "테크빌교육(주)",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260402003139",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 79933260,
+"operating": 866868635,
+"revenue": 29668476845,
+"year": 2024
+},
+{
+"net": -2737884173,
+"operating": -2193182464,
+"revenue": 29643865472,
+"year": 2025
+}
+]
+},
+"v": 4
+},
 "01455599": {
 "company": {
 "bizr_no": "2108125854",
@@ -109891,7 +110236,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260408001803",
@@ -109911,12 +110256,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "PM-International AG(LUX) 기타특수관계자 PM-International AG(DE)",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -110086,7 +110425,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260414001540",
@@ -110106,12 +110445,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": "외국 회사 표기",
-"name": "미국에 본점을 둔 Alphabet Inc",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -110172,7 +110505,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260410003546",
@@ -110192,12 +110525,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "으로부터 출자 받은 것으로 보아 부여일에 지분상품의 공정가치로 측정되며",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -110314,7 +110641,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -110513,7 +110840,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -111498,7 +111825,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260408000022",
@@ -111518,12 +111845,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "(주)세아홀딩스 동일 지배하에 있는 기업 ㈜세아엘앤에스",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -112410,6 +112731,43 @@
 "rate": 17.91,
 "rule": 2,
 "source": "사업보고서 최대주주"
+},
+"v": 4
+},
+"01507467": {
+"company": {
+"bizr_no": "2118171889",
+"ceo": "SLAVIN PAUL",
+"founded": "1991-10-01",
+"homepage": null,
+"industry_code": "46443",
+"jurir_no": "1101140008943",
+"market": "기타",
+"name": "이엘씨에이한국 유한회사",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20261002000268",
+"revenue_name": "매출액",
+"year": 2026,
+"years": [
+{
+"net": 33353541407,
+"operating": 35896759122,
+"revenue": 463095282928,
+"year": 2025
+},
+{
+"net": -4807235376,
+"operating": -13307283409,
+"revenue": 462574381436,
+"year": 2026
+}
+]
 },
 "v": 4
 },
@@ -113320,7 +113678,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260407002377",
@@ -113340,12 +113698,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 씨제이(주)의 종속ㆍ관계ㆍ공동기업 등 기타 특수관계자(*2) 주식회사 콘텐트리중앙 그룹사",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -113778,15 +114130,10 @@
 "date": "2026-08-06",
 "rcept_no": "20260806000356",
 "title": "타법인주식및출자증권처분결정"
-},
-{
-"date": "2025-11-12",
-"rcept_no": "20251112000473",
-"title": "유상증자결정"
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260403002420",
@@ -113806,12 +114153,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "SK(주)",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -114148,7 +114489,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260401004239",
@@ -114168,12 +114509,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 주식회사 비바리퍼블리카는 회사의 종업원에게 지배기업의주식선택권을 부여하였습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -114293,7 +114628,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260327001157",
@@ -114314,12 +114649,6 @@
 }
 ]
 },
-"owner": {
-"foreign": null,
-"name": "(주)엘에스 1",
-"rule": 2,
-"source": "감사보고서 지배기업"
-},
 "v": 4
 },
 "01529195": {
@@ -114336,7 +114665,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260406004419",
@@ -114357,7 +114686,6 @@
 }
 ]
 },
-"owner": null,
 "v": 4
 },
 "01535327": {
@@ -115488,7 +115816,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260410003549",
@@ -115508,12 +115836,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "으로부터 출자 받은 것으로 보아 부여일에 지분상품의 공정가치로 측정되며",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -116537,7 +116859,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-03",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260410003547",
@@ -116557,12 +116879,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "으로부터 출자 받은 것으로 보아 부여일에 지분상품의 공정가치로 측정되며",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -117361,7 +117677,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260327000182",
@@ -117381,12 +117697,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "(주)카카오 (주)카카오 지배기업 (주)카카오게",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -118265,7 +118575,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260320000522",
@@ -118285,12 +118595,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "지에스건설㈜ - - 64 980 종속기업 ZEIT C&A NANJING Co",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -118752,6 +119056,43 @@
 "owner": null,
 "v": 4
 },
+"01609260": {
+"company": {
+"bizr_no": "1048702238",
+"ceo": "황정욱",
+"founded": "2021-05-01",
+"homepage": "https://www.hanwhae-ssential.com",
+"industry_code": "26299",
+"jurir_no": "1313110256721",
+"market": "기타",
+"name": "한화이센셜 주식회사",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260401003966",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": -4846736798,
+"operating": -6891774078,
+"revenue": 103178742820,
+"year": 2024
+},
+{
+"net": -18567692817,
+"operating": -23118907593,
+"revenue": 111934379551,
+"year": 2025
+}
+]
+},
+"v": 4
+},
 "01609598": {
 "company": {
 "bizr_no": "6158702437",
@@ -118860,6 +119201,43 @@
 ]
 },
 "owner": null,
+"v": 4
+},
+"01614624": {
+"company": {
+"bizr_no": "2208875699",
+"ceo": "이확영, 임성수",
+"founded": "2014-03-20",
+"homepage": null,
+"industry_code": "58222",
+"jurir_no": "1101115366350",
+"market": "기타",
+"name": "그렙",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260407001368",
+"revenue_name": "영업수익",
+"year": 2025,
+"years": [
+{
+"net": 3459879573,
+"operating": 4196786506,
+"revenue": 20343359588,
+"year": 2024
+},
+{
+"net": 240783863,
+"operating": 266140250,
+"revenue": 13527566171,
+"year": 2025
+}
+]
+},
 "v": 4
 },
 "01615915": {
@@ -119667,6 +120045,11 @@
 },
 "disclosures": [
 {
+"date": "2026-11-26",
+"rcept_no": "20261126000123",
+"title": "비유동자산취득결정"
+},
+{
 "date": "2026-10-02",
 "rcept_no": "20261002000662",
 "title": "비유동자산취득결정"
@@ -119683,7 +120066,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260402002743",
@@ -119703,12 +120086,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "주식회사 케이티 종속기업 (주)오픈클라우드랩 관계기업 개봉피에프브이(주)",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -121498,7 +121875,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260402001018",
@@ -121518,12 +121895,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "두나무 주식회사 두나무 주식회사 기타특수관계자 주식회사 하이브 주식회사 하이브 지배기업의 관계기업 기타특수관계자 Levvels",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -121912,6 +122283,43 @@
 "name": "기업명 지분율(%) 당기말 전기말 EDU EDISON LTD",
 "rule": 2,
 "source": "감사보고서 지배기업"
+},
+"v": 4
+},
+"01674343": {
+"company": {
+"bizr_no": "2068674889",
+"ceo": "최현권",
+"founded": "2013-02-19",
+"homepage": "https://www.make-in.net",
+"industry_code": "75122",
+"jurir_no": "1101115069954",
+"market": "기타",
+"name": "(주)메이크인",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260401000970",
+"revenue_name": "영업수익",
+"year": 2025,
+"years": [
+{
+"net": 16748440,
+"operating": 249407627,
+"revenue": 9191741789,
+"year": 2024
+},
+{
+"net": 126420051,
+"operating": 382322082,
+"revenue": 11279559896,
+"year": 2025
+}
+]
 },
 "v": 4
 },
@@ -123868,7 +124276,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260331001875",
@@ -123888,12 +124296,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 주식회사 비바리퍼블리카는 회사의 종업원에게 지배기업의 주식선택권과 양도제한조건부주식(Restricted Stock Unit)을 부여하였습니다",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -125078,7 +125480,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260407001818",
@@ -125098,12 +125500,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "(*) LG전자 주식회사 지배기업 Bear Robotics",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -126719,7 +127115,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260407000420",
@@ -126740,7 +127136,6 @@
 }
 ]
 },
-"owner": null,
 "v": 4
 },
 "01784075": {
@@ -127582,7 +127977,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260327000138",
@@ -127602,12 +127997,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": ")으로써",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -129032,7 +129421,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260330000031",
@@ -129052,12 +129441,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "또는 피투자자에 대하여 공동지배력이나 유의적인 영향력이 있는 투자자가 투자자산을 원가법 또는 기업회계기준서 제1109호 '금융상품'에 따른 방법",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -129305,6 +129688,43 @@
 ]
 },
 "owner": null,
+"v": 4
+},
+"01829217": {
+"company": {
+"bizr_no": "4058601552",
+"ceo": "김현겸",
+"founded": "2019-11-01",
+"homepage": null,
+"industry_code": "58222",
+"jurir_no": "1101117278868",
+"market": "기타",
+"name": "(주)한국클라우드",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": {
+"basis": "감사보고서",
+"rcept_no": "20260407000545",
+"revenue_name": "매출액",
+"year": 2025,
+"years": [
+{
+"net": 1252015972,
+"operating": 937791054,
+"revenue": 25363772739,
+"year": 2024
+},
+{
+"net": -1001172317,
+"operating": -874456307,
+"revenue": 30138274069,
+"year": 2025
+}
+]
+},
 "v": 4
 },
 "01829864": {
@@ -130528,6 +130948,24 @@
 "rule": 2,
 "source": "감사보고서 지배기업"
 },
+"v": 4
+},
+"01857159": {
+"company": {
+"bizr_no": "1248660822",
+"ceo": "오재근",
+"founded": "2007-11-05",
+"homepage": "https://www.corechips.co.kr",
+"industry_code": "26294",
+"jurir_no": "1348110147414",
+"market": "기타",
+"name": "(주)코아칩스",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
+"finance": null,
 "v": 4
 },
 "01857593": {
@@ -131889,7 +132327,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260406002366",
@@ -131909,12 +132347,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "(주)케이티 95",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -131986,7 +132418,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -133385,7 +133817,7 @@
 },
 "disclosures": [],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": {
 "basis": "감사보고서",
 "rcept_no": "20260409003041",
@@ -133405,12 +133837,6 @@
 "year": 2025
 }
 ]
-},
-"owner": {
-"foreign": null,
-"name": "인 (주)비바리퍼블리카와 회사의",
-"rule": 2,
-"source": "감사보고서 지배기업"
 },
 "v": 4
 },
@@ -133949,7 +134375,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -134663,7 +135089,7 @@
 }
 ],
 "employees": null,
-"fetched": "2026-11-02",
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -135132,6 +135558,24 @@
 "disclosures": [],
 "employees": null,
 "fetched": "2026-11-02",
+"finance": null,
+"v": 4
+},
+"02010311": {
+"company": {
+"bizr_no": "2148758927",
+"ceo": "이준호",
+"founded": "2004-09-04",
+"homepage": null,
+"industry_code": "58111",
+"jurir_no": "1101113079252",
+"market": "기타",
+"name": "(주)이지수능교육",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 },
@@ -136125,6 +136569,24 @@
 "disclosures": [],
 "employees": null,
 "fetched": "2026-11-22",
+"finance": null,
+"v": 4
+},
+"02062527": {
+"company": {
+"bizr_no": "7608702192",
+"ceo": "최성집",
+"founded": "2020-09-15",
+"homepage": "https://www.quantum-ai.ai",
+"industry_code": "58222",
+"jurir_no": "1101117623740",
+"market": "기타",
+"name": "주식회사 퀀텀에이아이",
+"stock_code": null
+},
+"disclosures": [],
+"employees": null,
+"fetched": "2026-12-03",
 "finance": null,
 "v": 4
 }
