@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-08",
+ "started": "2026-12-08T14:41:24",
+ "sources": {
+  "zighang": {
+   "fetched": 7834,
+   "in_scope": 7833,
+   "complete": true,
+   "requests": 198,
+   "seconds": 80.1,
+   "errors": [],
+   "error_count": 0,
+   "new": 308,
+   "closed": 410
+  },
+  "remember": {
+   "fetched": 1477,
+   "in_scope": 1224,
+   "complete": true,
+   "requests": 57,
+   "seconds": 168.3,
+   "errors": [],
+   "error_count": 0,
+   "new": 26,
+   "closed": 27
+  },
+  "saramin": {
+   "fetched": 3554,
+   "in_scope": 1300,
+   "complete": true,
+   "requests": 41,
+   "seconds": 74.7,
+   "errors": [],
+   "error_count": 0,
+   "new": 116,
+   "closed": 65
+  },
+  "jobkorea": {
+   "fetched": 320,
+   "in_scope": 241,
+   "complete": true,
+   "requests": 50,
+   "seconds": 98.2,
+   "errors": [],
+   "error_count": 0,
+   "new": 25,
+   "closed": 20
+  }
+ },
+ "details": {
+  "zighang": {
+   "requested": 211,
+   "fetched": 211,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 84.5
+  },
+  "saramin": {
+   "requested": 65,
+   "fetched": 65,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 64.6
+  },
+  "jobkorea": {
+   "requested": 20,
+   "fetched": 20,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 38.3
+  }
+ },
+ "job_types": {
+  "pending": 0,
+  "classified": 415,
+  "calls": 6,
+  "secondary": {
+   "pending": 104,
+   "found": 0,
+   "calls": 1,
+   "error": "503"
+  }
+ },
+ "open": 7170,
+ "overseas_open": 3428,
+ "open_unique": 5697,
+ "duplicates": 1473,
+ "noise": 263,
+ "company_types": {
+  "중소·스타트업": 3452,
+  "대기업": 799,
+  "중견": 511,
+  "확인 안 됨": 707,
+  "외국계": 202,
+  "공기업·공공기관": 26
+ },
+ "personal_filter_pass": 1704,
+ "new": 475,
+ "closed": 522,
+ "finished": "2026-12-08T14:55:01"
+}
