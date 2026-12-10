@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-10",
+ "started": "2026-12-10T15:53:05",
+ "sources": {
+  "zighang": {
+   "fetched": 8114,
+   "in_scope": 8113,
+   "complete": true,
+   "requests": 201,
+   "seconds": 81.1,
+   "errors": [],
+   "error_count": 0,
+   "new": 328,
+   "closed": 340
+  },
+  "remember": {
+   "fetched": 0,
+   "in_scope": 0,
+   "complete": false,
+   "requests": 10,
+   "seconds": 27.0,
+   "errors": [
+    "{'job_category_ids': [339, 340, 343, 344, 345, 500]}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['데이터']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['AI']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['LLM']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['MLOps']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['빅데이터']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['머신러닝']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['BI']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['AX']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['Data']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search"
+   ],
+   "error_count": 10,
+   "new": 0,
+   "closed": 0
+  },
+  "saramin": {
+   "fetched": 3677,
+   "in_scope": 1345,
+   "complete": true,
+   "requests": 43,
+   "seconds": 71.5,
+   "errors": [],
+   "error_count": 0,
+   "new": 95,
+   "closed": 80
+  },
+  "jobkorea": {
+   "fetched": 333,
+   "in_scope": 254,
+   "complete": true,
+   "requests": 51,
+   "seconds": 100.3,
+   "errors": [],
+   "error_count": 0,
+   "new": 19,
+   "closed": 14
+  }
+ },
+ "details": {
+  "zighang": {
+   "requested": 224,
+   "fetched": 224,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 89.9
+  },
+  "saramin": {
+   "requested": 57,
+   "fetched": 57,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 57.7
+  },
+  "jobkorea": {
+   "requested": 16,
+   "fetched": 16,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 37.7
+  }
+ },
+ "job_types": {
+  "pending": 0,
+  "classified": 370,
+  "calls": 5,
+  "secondary": {
+   "pending": 0,
+   "found": 21,
+   "calls": 2
+  }
+ },
+ "open": 7512,
+ "overseas_open": 3441,
+ "open_unique": 5976,
+ "duplicates": 1536,
+ "noise": 278,
+ "company_types": {
+  "중소·스타트업": 3601,
+  "대기업": 842,
+  "중견": 521,
+  "확인 안 됨": 773,
+  "외국계": 204,
+  "공기업·공공기관": 35
+ },
+ "personal_filter_pass": 1325,
+ "new": 442,
+ "closed": 434,
+ "finished": "2026-12-10T16:01:47"
+}
