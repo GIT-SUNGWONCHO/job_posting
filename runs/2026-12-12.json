@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-12",
+ "started": "2026-12-12T17:46:34",
+ "sources": {
+  "zighang": {
+   "fetched": 8147,
+   "in_scope": 8146,
+   "complete": true,
+   "requests": 201,
+   "seconds": 80.8,
+   "errors": [],
+   "error_count": 0,
+   "new": 223,
+   "closed": 340
+  },
+  "remember": {
+   "fetched": 0,
+   "in_scope": 0,
+   "complete": false,
+   "requests": 10,
+   "seconds": 27.0,
+   "errors": [
+    "{'job_category_ids': [339, 340, 343, 344, 345, 500]}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['데이터']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['AI']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['LLM']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['MLOps']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['빅데이터']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['머신러닝']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['BI']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['AX']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search",
+    "{'keywords': ['Data']}: 403 Client Error: Forbidden for url: https://career-api.rememberapp.co.kr/job_postings/search"
+   ],
+   "error_count": 10,
+   "new": 0,
+   "closed": 0
+  },
+  "saramin": {
+   "fetched": 3642,
+   "in_scope": 1328,
+   "complete": true,
+   "requests": 43,
+   "seconds": 61.1,
+   "errors": [],
+   "error_count": 0,
+   "new": 21,
+   "closed": 63
+  },
+  "jobkorea": {
+   "fetched": 0,
+   "in_scope": 0,
+   "complete": false,
+   "requests": 9,
+   "seconds": 418.0,
+   "errors": [
+    "DBA: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/Home/_HH_GI_List/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1b74b710>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))",
+    "데이터엔지니어: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/Home/_HH_GI_List/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1c417b60>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))",
+    "데이터사이언티스트: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/Home/_HH_GI_List/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1e0559d0>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))",
+    "AI/ML엔지니어: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/Home/_HH_GI_List/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1c417b60>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))",
+    "AI/ML연구원: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/Home/_HH_GI_List/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1b74bbf0>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))",
+    "데이터분석가: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/Home/_HH_GI_List/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1e0562d0>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))",
+    "MLOps엔지니어: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/Home/_HH_GI_List/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1e054a40>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))",
+    "AI서비스개발자: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/Home/_HH_GI_List/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1e054fb0>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))",
+    "AI기획자: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/Home/_HH_GI_List/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1b74aed0>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))"
+   ],
+   "error_count": 9,
+   "new": 0,
+   "closed": 0
+  }
+ },
+ "details": {
+  "zighang": {
+   "requested": 144,
+   "fetched": 144,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 57.5
+  },
+  "saramin": {
+   "requested": 10,
+   "fetched": 10,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 9.3
+  },
+  "jobkorea": {
+   "requested": 2,
+   "fetched": 0,
+   "remaining": 2,
+   "errors": [
+    "상세 50452322: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/GI_Read_Comt_Ifrm?Gno=50452322&PageGbn=HH (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1e0562d0>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))",
+    "상세 50460995: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Recruit/GI_Read_Comt_Ifrm?Gno=50460995&PageGbn=HH (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x755c1e0540b0>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=10.0)'))"
+   ],
+   "seconds": 92.9
+  }
+ },
+ "job_types": {
+  "pending": 0,
+  "classified": 188,
+  "calls": 3,
+  "secondary": {
+   "pending": 0,
+   "found": 4,
+   "calls": 1
+  }
+ },
+ "open": 7378,
+ "overseas_open": 3398,
+ "open_unique": 5830,
+ "duplicates": 1548,
+ "noise": 285,
+ "company_types": {
+  "중소·스타트업": 3436,
+  "대기업": 841,
+  "중견": 521,
+  "확인 안 됨": 795,
+  "외국계": 205,
+  "공기업·공공기관": 32
+ },
+ "personal_filter_pass": 1255,
+ "new": 244,
+ "closed": 403,
+ "finished": "2026-12-12T17:59:46"
+}
