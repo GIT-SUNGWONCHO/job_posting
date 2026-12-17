@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-17",
+ "started": "2026-12-17T08:26:33",
+ "sources": {
+  "zighang": {
+   "fetched": 0,
+   "in_scope": 0,
+   "complete": false,
+   "requests": 52,
+   "seconds": 20.6,
+   "errors": [
+    "분류 AI_데이터: 직행 응답에 data가 없음: {'depthOnes': 'AI_데이터'}",
+    "키워드 데이터: 직행 응답에 data가 없음: {'keyword': '데이터'}",
+    "키워드 AI: 직행 응답에 data가 없음: {'keyword': 'AI'}",
+    "키워드 인공지능: 직행 응답에 data가 없음: {'keyword': '인공지능'}",
+    "키워드 머신러닝: 직행 응답에 data가 없음: {'keyword': '머신러닝'}",
+    "키워드 딥러닝: 직행 응답에 data가 없음: {'keyword': '딥러닝'}",
+    "키워드 LLM: 직행 응답에 data가 없음: {'keyword': 'LLM'}",
+    "키워드 MLOps: 직행 응답에 data가 없음: {'keyword': 'MLOps'}",
+    "키워드 빅데이터: 직행 응답에 data가 없음: {'keyword': '빅데이터'}",
+    "키워드 BI: 직행 응답에 data가 없음: {'keyword': 'BI'}",
+    "키워드 AX: 직행 응답에 data가 없음: {'keyword': 'AX'}",
+    "키워드 데이터 아키텍트: 직행 응답에 data가 없음: {'keyword': '데이터 아키텍트'}",
+    "키워드 데이터 거버넌스: 직행 응답에 data가 없음: {'keyword': '데이터 거버넌스'}",
+    "대기업 AI_데이터: 직행 응답에 data가 없음: {'depthOnes': 'AI_데이터', 'companyTypes': '대기업'}",
+    "대기업 데이터: 직행 응답에 data가 없음: {'keyword': '데이터', 'companyTypes': '대기업'}",
+    "대기업 AI: 직행 응답에 data가 없음: {'keyword': 'AI', 'companyTypes': '대기업'}",
+    "대기업 인공지능: 직행 응답에 data가 없음: {'keyword': '인공지능', 'companyTypes': '대기업'}",
+    "대기업 머신러닝: 직행 응답에 data가 없음: {'keyword': '머신러닝', 'companyTypes': '대기업'}",
+    "대기업 딥러닝: 직행 응답에 data가 없음: {'keyword': '딥러닝', 'companyTypes': '대기업'}",
+    "대기업 LLM: 직행 응답에 data가 없음: {'keyword': 'LLM', 'companyTypes': '대기업'}"
+   ],
+   "error_count": 52,
+   "new": 0,
+   "closed": 0
+  },
+  "remember": {
+   "fetched": 1292,
+   "in_scope": 1052,
+   "complete": true,
+   "requests": 51,
+   "seconds": 150.3,
+   "errors": [],
+   "error_count": 0,
+   "new": 19,
+   "closed": 20
+  },
+  "saramin": {
+   "fetched": 3486,
+   "in_scope": 1294,
+   "complete": true,
+   "requests": 40,
+   "seconds": 53.0,
+   "errors": [],
+   "error_count": 0,
+   "new": 69,
+   "closed": 55
+  },
+  "jobkorea": {
+   "fetched": 313,
+   "in_scope": 242,
+   "complete": true,
+   "requests": 47,
+   "seconds": 92.2,
+   "errors": [],
+   "error_count": 0,
+   "new": 7,
+   "closed": 7
+  }
+ },
+ "details": {
+  "zighang": {
+   "requested": 11,
+   "fetched": 0,
+   "remaining": 11,
+   "errors": [
+    "상세 2cf41bcd-b835-4c00-8223-64c054af5b9d: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/2cf41bcd-b835-4c00-8223-64c054af5b9d",
+    "상세 87ef7dd0-a217-40bf-bc58-f4ec3fbe3b19: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/87ef7dd0-a217-40bf-bc58-f4ec3fbe3b19",
+    "상세 488f756e-9aae-45a4-9d3f-cd7115b7194f: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/488f756e-9aae-45a4-9d3f-cd7115b7194f",
+    "상세 6d0a32fe-40d2-433d-8cf1-df8a3d02e3df: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/6d0a32fe-40d2-433d-8cf1-df8a3d02e3df",
+    "상세 91b45e35-d2b0-4989-a8d6-3d66eeb7d51c: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/91b45e35-d2b0-4989-a8d6-3d66eeb7d51c",
+    "상세 d1542fd6-7dd5-4d69-94a8-1f7b24bc462a: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/d1542fd6-7dd5-4d69-94a8-1f7b24bc462a",
+    "상세 68819274-95a5-4b42-be30-4bb900593be2: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/68819274-95a5-4b42-be30-4bb900593be2",
+    "상세 b33fb71a-cc03-446c-95a4-1a3898e57704: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/b33fb71a-cc03-446c-95a4-1a3898e57704",
+    "상세 26fce93d-f59e-45d1-a254-0dc3c963c0a9: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/26fce93d-f59e-45d1-a254-0dc3c963c0a9",
+    "상세 a550722e-866a-4124-89d1-b40ffc2e0d9d: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/a550722e-866a-4124-89d1-b40ffc2e0d9d",
+    "상세 d3ee9739-4a43-43db-a519-f3025fb22da7: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/d3ee9739-4a43-43db-a519-f3025fb22da7"
+   ],
+   "seconds": 4.2
+  },
+  "saramin": {
+   "requested": 56,
+   "fetched": 56,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 55.2
+  },
+  "jobkorea": {
+   "requested": 7,
+   "fetched": 7,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 12.1
+  }
+ },
+ "job_types": {
+  "pending": 0,
+  "classified": 158,
+  "calls": 2,
+  "secondary": {
+   "pending": 0,
+   "found": 14,
+   "calls": 1
+  }
+ },
+ "open": 7348,
+ "overseas_open": 3362,
+ "open_unique": 5875,
+ "duplicates": 1473,
+ "noise": 284,
+ "company_types": {
+  "중소·스타트업": 3457,
+  "대기업": 804,
+  "중견": 522,
+  "확인 안 됨": 844,
+  "외국계": 212,
+  "공기업·공공기관": 36
+ },
+ "personal_filter_pass": 584,
+ "new": 95,
+ "closed": 82,
+ "finished": "2026-12-17T08:33:22"
+}
