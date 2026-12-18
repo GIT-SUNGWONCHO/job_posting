@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-19",
+ "started": "2026-12-19T06:09:57",
+ "sources": {
+  "zighang": {
+   "fetched": 0,
+   "in_scope": 0,
+   "complete": false,
+   "requests": 52,
+   "seconds": 20.7,
+   "errors": [
+    "분류 AI_데이터: 직행 응답에 data가 없음: {'depthOnes': 'AI_데이터'}",
+    "키워드 데이터: 직행 응답에 data가 없음: {'keyword': '데이터'}",
+    "키워드 AI: 직행 응답에 data가 없음: {'keyword': 'AI'}",
+    "키워드 인공지능: 직행 응답에 data가 없음: {'keyword': '인공지능'}",
+    "키워드 머신러닝: 직행 응답에 data가 없음: {'keyword': '머신러닝'}",
+    "키워드 딥러닝: 직행 응답에 data가 없음: {'keyword': '딥러닝'}",
+    "키워드 LLM: 직행 응답에 data가 없음: {'keyword': 'LLM'}",
+    "키워드 MLOps: 직행 응답에 data가 없음: {'keyword': 'MLOps'}",
+    "키워드 빅데이터: 직행 응답에 data가 없음: {'keyword': '빅데이터'}",
+    "키워드 BI: 직행 응답에 data가 없음: {'keyword': 'BI'}",
+    "키워드 AX: 직행 응답에 data가 없음: {'keyword': 'AX'}",
+    "키워드 데이터 아키텍트: 직행 응답에 data가 없음: {'keyword': '데이터 아키텍트'}",
+    "키워드 데이터 거버넌스: 직행 응답에 data가 없음: {'keyword': '데이터 거버넌스'}",
+    "대기업 AI_데이터: 직행 응답에 data가 없음: {'depthOnes': 'AI_데이터', 'companyTypes': '대기업'}",
+    "대기업 데이터: 직행 응답에 data가 없음: {'keyword': '데이터', 'companyTypes': '대기업'}",
+    "대기업 AI: 직행 응답에 data가 없음: {'keyword': 'AI', 'companyTypes': '대기업'}",
+    "대기업 인공지능: 직행 응답에 data가 없음: {'keyword': '인공지능', 'companyTypes': '대기업'}",
+    "대기업 머신러닝: 직행 응답에 data가 없음: {'keyword': '머신러닝', 'companyTypes': '대기업'}",
+    "대기업 딥러닝: 직행 응답에 data가 없음: {'keyword': '딥러닝', 'companyTypes': '대기업'}",
+    "대기업 LLM: 직행 응답에 data가 없음: {'keyword': 'LLM', 'companyTypes': '대기업'}"
+   ],
+   "error_count": 52,
+   "new": 0,
+   "closed": 0
+  },
+  "remember": {
+   "fetched": 1287,
+   "in_scope": 1055,
+   "complete": true,
+   "requests": 51,
+   "seconds": 150.3,
+   "errors": [],
+   "error_count": 0,
+   "new": 12,
+   "closed": 18
+  },
+  "saramin": {
+   "fetched": 3538,
+   "in_scope": 1316,
+   "complete": true,
+   "requests": 41,
+   "seconds": 54.2,
+   "errors": [],
+   "error_count": 0,
+   "new": 140,
+   "closed": 122
+  },
+  "jobkorea": {
+   "fetched": 303,
+   "in_scope": 236,
+   "complete": true,
+   "requests": 45,
+   "seconds": 88.2,
+   "errors": [],
+   "error_count": 0,
+   "new": 9,
+   "closed": 14
+  }
+ },
+ "details": {
+  "zighang": {
+   "requested": 23,
+   "fetched": 0,
+   "remaining": 23,
+   "errors": [
+    "상세 2cf41bcd-b835-4c00-8223-64c054af5b9d: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/2cf41bcd-b835-4c00-8223-64c054af5b9d",
+    "상세 87ef7dd0-a217-40bf-bc58-f4ec3fbe3b19: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/87ef7dd0-a217-40bf-bc58-f4ec3fbe3b19",
+    "상세 fbd00810-1a89-43be-8443-7778013ef991: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/fbd00810-1a89-43be-8443-7778013ef991",
+    "상세 488f756e-9aae-45a4-9d3f-cd7115b7194f: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/488f756e-9aae-45a4-9d3f-cd7115b7194f",
+    "상세 6d0a32fe-40d2-433d-8cf1-df8a3d02e3df: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/6d0a32fe-40d2-433d-8cf1-df8a3d02e3df",
+    "상세 91b45e35-d2b0-4989-a8d6-3d66eeb7d51c: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/91b45e35-d2b0-4989-a8d6-3d66eeb7d51c",
+    "상세 d1542fd6-7dd5-4d69-94a8-1f7b24bc462a: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/d1542fd6-7dd5-4d69-94a8-1f7b24bc462a",
+    "상세 8d028027-97a1-409a-abec-b29a4d059699: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/8d028027-97a1-409a-abec-b29a4d059699",
+    "상세 68819274-95a5-4b42-be30-4bb900593be2: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/68819274-95a5-4b42-be30-4bb900593be2",
+    "상세 81942ffb-f7e4-4aa1-8791-eeed8589dfc2: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/81942ffb-f7e4-4aa1-8791-eeed8589dfc2",
+    "상세 1486248a-e5bf-44fd-9728-11f73da68cb8: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/1486248a-e5bf-44fd-9728-11f73da68cb8",
+    "상세 551b5555-f411-4028-8eb7-5bfa0853b387: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/551b5555-f411-4028-8eb7-5bfa0853b387",
+    "상세 c829f608-298d-49bc-b113-a7bb10e690e9: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/c829f608-298d-49bc-b113-a7bb10e690e9",
+    "상세 7e5b39e6-32a0-4134-9eac-5800850a349e: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/7e5b39e6-32a0-4134-9eac-5800850a349e",
+    "상세 b33fb71a-cc03-446c-95a4-1a3898e57704: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/b33fb71a-cc03-446c-95a4-1a3898e57704",
+    "상세 7826dfd4-49b8-4372-abe4-4db1792a5185: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/7826dfd4-49b8-4372-abe4-4db1792a5185",
+    "상세 26fce93d-f59e-45d1-a254-0dc3c963c0a9: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/26fce93d-f59e-45d1-a254-0dc3c963c0a9",
+    "상세 14b4c671-dab6-4997-82ab-989ffac8d8a7: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/14b4c671-dab6-4997-82ab-989ffac8d8a7",
+    "상세 3a8106a8-385e-4aeb-8ed6-8316d410fa44: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/3a8106a8-385e-4aeb-8ed6-8316d410fa44",
+    "상세 a550722e-866a-4124-89d1-b40ffc2e0d9d: 403 Client Error: Forbidden for url: https://api.zighang.com/api/recruitments/a550722e-866a-4124-89d1-b40ffc2e0d9d"
+   ],
+   "seconds": 9.1
+  },
+  "saramin": {
+   "requested": 107,
+   "fetched": 107,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 106.2
+  },
+  "jobkorea": {
+   "requested": 7,
+   "fetched": 7,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 12.2
+  }
+ },
+ "job_types": {
+  "pending": 0,
+  "classified": 160,
+  "calls": 2,
+  "secondary": {
+   "pending": 0,
+   "found": 4,
+   "calls": 1
+  }
+ },
+ "open": 7364,
+ "overseas_open": 3365,
+ "open_unique": 5943,
+ "duplicates": 1421,
+ "noise": 288,
+ "company_types": {
+  "대기업": 814,
+  "중소·스타트업": 3489,
+  "중견": 523,
+  "외국계": 212,
+  "확인 안 됨": 868,
+  "공기업·공공기관": 37
+ },
+ "personal_filter_pass": 601,
+ "new": 161,
+ "closed": 154,
+ "finished": "2026-12-19T06:17:37"
+}
