@@ -179,6 +179,8 @@
 밖에서 직접 확인한 내용이라 사이트가 바뀌면 달라질 수 있다. 확인한 날짜를 함께 적는다.
 
 **직행** (2026.10.12~13 확인)
+
+- **2026.12.22부터 수집을 끔.** robots.txt가 `User-agent: *`에 `Disallow: /`이고, 개인·학습·비영리도 예외 없이 자동 수집과 비공개 API 호출을 금지한다. 수집 허가는 내주지 않고 사업자 간 데이터 제휴만 문의를 받는다. 12.17부터 목록은 빈 응답, 상세는 403이다. 아래는 끄기 전에 확인한 기록이다.
 - 목록: `GET https://api.zighang.com/api/recruitments/v4`. page는 0부터, size는 최대 100. 파라미터: keyword, depthOnes, depthTwos, careerMin, careerMax, companyTypes, affiliates 등. `Origin`·`Referer` 헤더는 `https://zighang.com`.
 - 열린 공고만 주고 기간 조회는 안 된다. `sort`, `startDate`, `endDate`를 넣으면 `data=null`이 온다.
 - 직무 대분류 `AI_데이터`가 약 7,800건이고, 데이터·AI 소분류는 모두 이 안에 있다.

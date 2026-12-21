@@ -3,7 +3,9 @@
 
 sources:
   zighang:
-    enabled: true
+    # 꺼 둔다(2026-12-22). 직행 robots.txt가 개인·비영리까지 모든 자동 수집과 내부 API 호출을 금지하고(User-agent: * Disallow: /),
+    # 2026-12-17부터 상세 요청이 403이다. 우회하지 않는다. 정식 경로는 사업자 간 데이터 제휴뿐(docs/collection.md)
+    enabled: false
     # 직행 직무 대분류 전체를 받는다(AI_데이터 약 7,800건)
     categories: [AI_데이터]
     # 다른 분류에 있는 공고는 제목 검색으로 보강한다. 결과가 제목 일치 순이라
