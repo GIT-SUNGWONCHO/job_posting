@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-28",
+ "started": "2026-12-28T06:27:57",
+ "sources": {
+  "remember": {
+   "fetched": 1261,
+   "in_scope": 1026,
+   "complete": true,
+   "requests": 50,
+   "seconds": 147.3,
+   "errors": [],
+   "error_count": 0,
+   "new": 0,
+   "closed": 12
+  },
+  "saramin": {
+   "fetched": 0,
+   "in_scope": 0,
+   "complete": false,
+   "requests": 4,
+   "seconds": 184.8,
+   "errors": [
+    "목록: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/jobs/list/job-category?cat_kewd=82%2C83%2C106%2C107%2C108%2C109%2C116%2C123%2C125%2C126%2C131%2C133%2C160%2C161%2C181%2C193%2C856%2C1658%2C2246%2C2248&page=1&page_count=100&sort=RD (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7f788b906b40>, 'Connection to www.saramin.co.kr timed out. (connect timeout=10.0)'))",
+    "대기업: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/jobs/list/job-category?cat_kewd=82%2C83%2C106%2C107%2C108%2C109%2C116%2C123%2C125%2C126%2C131%2C133%2C160%2C161%2C181%2C193%2C856%2C1658%2C2246%2C2248&page=1&page_count=100&sort=RD&company_type=scale001 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7f788b84faa0>, 'Connection to www.saramin.co.kr timed out. (connect timeout=10.0)'))",
+    "공기업·공공기관: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/jobs/list/job-category?cat_kewd=82%2C83%2C106%2C107%2C108%2C109%2C116%2C123%2C125%2C126%2C131%2C133%2C160%2C161%2C181%2C193%2C856%2C1658%2C2246%2C2248&page=1&page_count=100&sort=RD&company_type=public (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7f788b8ab8c0>, 'Connection to www.saramin.co.kr timed out. (connect timeout=10.0)'))",
+    "외국계: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/jobs/list/job-category?cat_kewd=82%2C83%2C106%2C107%2C108%2C109%2C116%2C123%2C125%2C126%2C131%2C133%2C160%2C161%2C181%2C193%2C856%2C1658%2C2246%2C2248&page=1&page_count=100&sort=RD&company_type=foreign (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7f788b9069f0>, 'Connection to www.saramin.co.kr timed out. (connect timeout=10.0)'))"
+   ],
+   "error_count": 4,
+   "new": 0,
+   "closed": 0
+  },
+  "jobkorea": {
+   "fetched": 301,
+   "in_scope": 232,
+   "complete": true,
+   "requests": 47,
+   "seconds": 92.2,
+   "errors": [],
+   "error_count": 0,
+   "new": 2,
+   "closed": 1
+  }
+ },
+ "details": {
+  "saramin": {
+   "requested": 1,
+   "fetched": 0,
+   "remaining": 1,
+   "errors": [
+    "상세 55855323: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/jobs/relay/view-detail?rec_idx=55855323&rec_seq=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7f7889ee8980>, 'Connection to www.saramin.co.kr timed out. (connect timeout=10.0)'))"
+   ],
+   "seconds": 46.7
+  },
+  "jobkorea": {
+   "requested": 2,
+   "fetched": 2,
+   "remaining": 0,
+   "errors": [],
+   "seconds": 2.2
+  }
+ },
+ "job_types": {
+  "pending": 0,
+  "classified": 2,
+  "calls": 1,
+  "secondary": {
+   "pending": 0,
+   "found": 1,
+   "calls": 1
+  }
+ },
+ "open": 7286,
+ "overseas_open": 3363,
+ "open_unique": 6080,
+ "duplicates": 1206,
+ "noise": 290,
+ "company_types": {
+  "중소·스타트업": 3558,
+  "대기업": 840,
+  "중견": 531,
+  "외국계": 214,
+  "확인 안 됨": 898,
+  "공기업·공공기관": 39
+ },
+ "personal_filter_pass": 449,
+ "new": 2,
+ "closed": 13,
+ "finished": "2026-12-28T06:36:04"
+}
